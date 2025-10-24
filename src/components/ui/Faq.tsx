@@ -3,6 +3,7 @@
 import React from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
+import { AnimatedContainer } from "../Common/blocks/feature-cards-demo";
 
 type FAQ = {
   q: string;
@@ -59,8 +60,6 @@ const DEFAULT_FAQS: FAQ[] = [
   },
 ];
 
-
-
 export default function Faq({
   title = "Frequently Asked Questions",
   description = "Answers to common questions about our platform, pricing, and support.",
@@ -83,14 +82,14 @@ export default function Faq({
       </div>
 
       <div className="mx-auto max-w-5xl">
-        <header className="mb-8">
-           <h2 className="text-3xl font-bold tracking-wide text-balance md:text-4xl lg:text-4xl xl:text-5xl xl:font-bold text-center">
+        <AnimatedContainer className="mx-auto max-w-3xl text-center pb-6 ">
+          <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
             {title}
           </h2>
-          <p className="mt-2 text-sm text-center text-neutral-400 md:text-base">
+          <p className="text-muted-foreground text-base md:text-lg tracking-wide">
             {description}
           </p>
-        </header>
+        </AnimatedContainer>
 
         <ul className="divide-y divide-white/10 rounded-xl border border-white/10 bg-white/[0.02]">
           {faqs.map((item, i) => {

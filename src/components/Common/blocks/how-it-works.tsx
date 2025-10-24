@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Bot, MessageSquare, Share2, Database, BarChart3 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
+import { AnimatedContainer } from "./feature-cards-demo";
 
 interface Feature {
   id: number;
@@ -112,21 +113,19 @@ export default function HowItWorks() {
   return (
     <div className="relative text-white py-20 mx-auto w-full max-w-6xl">
       <div className="container mx-auto px-4">
-        {/* Header */}
-        <div className="text-center mb-20">
+        <AnimatedContainer className="mx-auto max-w-3xl text-center pb-6">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-6">
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
             <span className="text-sm text-gray-400">Workflow</span>
           </div>
-          <h2 className="text-3xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-white via-gray-300 to-gray-500 bg-clip-text text-transparent">
+          <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
             How Rhinontech Works
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-base md:text-lg tracking-wide">
             From first chat to closed deal — one AI layer powers your entire
             customer journey
           </p>
-        </div>
-
+        </AnimatedContainer>
         {/* Main Content */}
         <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto">
           {/* Left - Scrolling Cards */}
@@ -166,7 +165,7 @@ export default function HowItWorks() {
                       {feature.description}
                     </p>
                     <p className="text-blue-400 font-semibold">
-                      {feature.highlight}
+                      {">> "}{feature.highlight}
                     </p>
                     {feature.cta && (
                       <button className="mt-3 w-fit inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-black font-semibold hover:bg-white/90 transition-colors">
@@ -212,16 +211,8 @@ export default function HowItWorks() {
               </div>
 
               {/* Counter */}
-              <div className="mt-6 flex items-center justify-between">
-                <div className="text-sm text-gray-500">
-                  <span className="text-3xl font-bold text-white">
-                    {String(activeIndex + 1).padStart(2, "0")}
-                  </span>
-                  <span className="text-gray-600">
-                    {" "}
-                    / {String(features.length).padStart(2, "0")}
-                  </span>
-                </div>
+              <div className="mt-6 flex items-center justify-end">
+        
                 <div className="flex gap-2">
                   {features.map((_, index) => (
                     <div
