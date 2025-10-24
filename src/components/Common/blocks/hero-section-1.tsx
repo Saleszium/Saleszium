@@ -77,65 +77,65 @@ export function HeroSection() {
             </div>
 
             {/* HERO CONTENT */}
-            <div className="mx-auto max-w-5xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
+            <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
-                <h1 className="mt-8 max-w-5xl mx-auto bg-gradient-text-radial bg-clip-text text-transparent text-balance text-3xl md:text-7xl lg:mt-16 xl:text-[5.25rem] font-semibold pb-2.5">
+                <h1 className="mt-8 max-w-6xl mx-auto bg-gradient-text-radial bg-clip-text text-transparent text-balance text-3xl md:text-7xl lg:mt-16 xl:text-[4.25rem] font-semibold leading-[70px] pb-2.5">
                   Rhinon is the only tool you need for customer engagement and
                   growth
                 </h1>
-                <p className="mx-auto mt-8 max-w-2xl text-balance text-lg">
+                <p className="mx-auto text-gray-300 mt-5 max-w-4xl text-balance text-[22px] ">
                   Meet the AI system that unifies chat, CRM and support. Capture
                   leads, resolve queries and grow faster
                 </p>
               </AnimatedGroup>
 
               {/* CTA Buttons */}
-              <AnimatedGroup
-                variants={{
-                  container: {
-                    visible: {
-                      transition: {
-                        staggerChildren: 0.05,
-                        delayChildren: 0.75,
-                      },
-                    },
-                  },
-                  ...transitionVariants,
-                }}
-                className="mt-12 flex flex-col md:flex-row items-center justify-center gap-2 w-full px-0 md:px-4"
-              >
-                {/* First Button */}
-                <div
-                  key={2}
-                  className="w-full md:w-auto flex bg-foreground/10 rounded-[14px] border p-0.5 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:bg-foreground/20"
-                >
-                  <Button
-                    asChild
-                    size="lg"
-                    className="flex-1 sm:w-full w-[300px] rounded-xl px-5 text-base bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
-                  >
-                    <Link href="#link">
-                      <span className="text-nowrap">Try for Free</span>
-                    </Link>
-                  </Button>
-                </div>
+         <AnimatedGroup
+  variants={{
+    container: {
+      visible: {
+        transition: {
+          staggerChildren: 0.05,
+          delayChildren: 0.75,
+        },
+      },
+    },
+    ...transitionVariants,
+  }}
+  className="mt-8 flex flex-col md:flex-row items-center justify-center gap-4 w-full px-0 md:px-4"
+>
+  {/* First Button */}
+  <div
+    key={2}
+    className="w-full md:w-auto flex bg-foreground/10 rounded-[16px] border p-1 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:bg-foreground/20"
+  >
+    <Button
+      asChild
+      size="lg"
+      className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl  px-7 sm:px-12 text-lg font-medium bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
+    >
+      <Link href="#link">
+        <span className="text-nowrap">Try for Free</span>
+      </Link>
+    </Button>
+  </div>
 
-                {/* Second Button */}
+  {/* Second Button */}
+  <div key={1} className="w-full md:w-auto flex">
+    <Button
+      asChild
+      size="lg"
+      variant="ghost"
+      className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
+    >
+      <Link href="#link">
+        <span className="text-nowrap">Contact Sales</span>
+      </Link>
+    </Button>
+  </div>
+</AnimatedGroup>
 
-                <div key={1} className="w-full md:w-auto flex">
-                  <Button
-                    asChild
-                    size="lg"
-                    variant="ghost"
-                    className="flex-1 sm:w-full w-[300px]  h-10.5 rounded-xl px-5 border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
-                  >
-                    <Link href="#link">
-                      <span className="text-nowrap">Contact Sales</span>
-                    </Link>
-                  </Button>
-                </div>
-              </AnimatedGroup>
             </div>
 
             {/* IMAGE MOCKUP */}
@@ -155,7 +155,7 @@ export function HeroSection() {
               <div className="relative mt-8 overflow-hidden px-2 sm:mt-12 md:mt-20">
                 <div
                   aria-hidden
-                  className="bg-gradient-to-b to-background absolute inset-0 z-10 from-transparent from-35%"
+                  // className="bg-gradient-to-b to-background absolute inset-0 z-10 from-transparent from-35%"
                 />
                 <div className="inset-shadow-2xs dark:inset-shadow-white/20 bg-background relative mx-auto max-w-6xl overflow-hidden rounded-2xl border p-4 shadow-lg shadow-zinc-950/15">
                   <img
