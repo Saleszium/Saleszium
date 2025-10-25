@@ -1,5 +1,6 @@
 "use client";
 import React, { useEffect, useRef } from "react";
+import { AnimatedContainer } from "../Common/blocks/feature-cards-demo";
 
 // Reusable BentoItem component
 const BentoItem = ({
@@ -43,10 +44,13 @@ export const CyberneticBentoGrid = () => {
     <section className="bg-background relative overflow-hidden">
       <div className="container mx-auto px-6">
         <div className="w-full max-w-6xl mx-auto z-10">
-          <h2 className="text-3xl sm:text-5xl font-bold text-center   bg-gradient-text-radial bg-clip-text text-transparent mb-8">
-            Everything you need to engage, warmup, and convert your website
-            leads at one place
-          </h2>
+          <AnimatedContainer className="mx-auto max-w-5xl text-center mb-6">
+            <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
+              Everything you need to engage, warmup, and convert your website
+              leads at one place
+            </h2>
+          </AnimatedContainer>
+
           <div className="bento-grid">
             <BentoItem className="col-span-2 row-span-2 flex flex-col justify-between">
               <div>

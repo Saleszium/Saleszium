@@ -147,9 +147,9 @@ export default function TestimonialsSection2() {
         {/* Infinite Horizontal Scroll */}
         <div className="relative overflow-hidden ">
           {/* Left Shadow */}
-          <div className="absolute left-0 top-0 h-full w-16 pointer-events-none bg-gradient-to-r from-neutral-950 to-transparent z-20" />
+          <div className="hidden lg:block absolute left-0 top-0 h-full w-16 pointer-events-none bg-gradient-to-r from-neutral-950 to-transparent z-20" />
           {/* Right Shadow */}
-          <div className="absolute right-0 top-0 h-full w-16 pointer-events-none bg-gradient-to-l from-neutral-950 to-transparent z-20" />
+          <div className=" hidden lg:blockabsolute right-0 top-0 h-full w-16 pointer-events-none bg-gradient-to-l from-neutral-950 to-transparent z-20" />
 
           <motion.div
             className="flex gap-4 w-max"
