@@ -4,6 +4,12 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedGroup } from "@/components/ui/animated-group";
 import ShimmerBadge from "./ShimmerBadge";
+import { Bangers } from "next/font/google";
+
+const bangers = Bangers({
+  weight: "400",
+  subsets: ["latin"],
+});
 
 const transitionVariants = {
   item: {
@@ -77,19 +83,19 @@ export function HeroSection() {
             </div>
 
             {/* HERO CONTENT */}
-            <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
+            <div className="mx-auto max-w-7xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
 
                 <h1
-                  className="mt-6 lg:mt-16 max-w-6xl mx-auto 
+                  className="mt-6 lg:mt-8 max-w-7xl mx-auto 
                bg-gradient-text-radial bg-clip-text text-transparent text-balance 
                text-3xl sm:text-4xl md:text-5xl lg:text-[4.25rem] 
                font-bold leading-snug sm:leading-tight md:leading-[65px] 
                pb-3 px-4"
                 >
-                  Rhinon is the only tool you need for customer engagement and
-                  growth
+             Rhinon :
+                  All-in-One Customer Growth Platform
                 </h1>
 
                 <p
