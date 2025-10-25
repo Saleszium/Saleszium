@@ -38,6 +38,7 @@ const features: Feature[] = [
     description:
       "Behavioral targeting and smart triggers (scroll depth, time on page, exit intent) deliver tailored offers, resources, or recommendations automatically.",
     highlight: "Turn passive visitors into engaged prospects",
+    cta: "Try Now",
     icon: <MessageSquare className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=800&h=600&fit=crop",
@@ -49,6 +50,7 @@ const features: Feature[] = [
     description:
       "Route your leads to sales, support, or marketing teams based on their journey stage.",
     highlight: "Faster response, higher conversions, zero miscommunication",
+    cta: "Try Now",
     icon: <Share2 className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
@@ -60,6 +62,7 @@ const features: Feature[] = [
     description:
       "Track conversations, deals, and customer data in one view. Run automated email or AI-assisted outreach to nurture leads through your pipeline.",
     highlight: "From first chat to deal close — fully connected",
+    cta: "Try Now",
     icon: <Database className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1581091870627-3a506c8a06c0?w=800&h=600&fit=crop",
@@ -71,6 +74,7 @@ const features: Feature[] = [
     description:
       "Monitor your website’s SEO health, track campaign performance, and get actionable insights on lead flow and conversions.",
     highlight: "Continuous optimization, powered by data",
+    cta: "Try Now",
     icon: <BarChart3 className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop",
@@ -129,7 +133,7 @@ export default function HowItWorks() {
         {/* Main Content */}
         <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto">
           {/* Left - Scrolling Cards */}
-          <div className="space-y-16">
+          <div className="space-y-2 sm:space-y-16">
             {features.map((feature, index) => (
               <div
                 key={feature.id}
@@ -140,7 +144,9 @@ export default function HowItWorks() {
               >
                 <div
                   className={`w-full transition-all duration-500 ${
-                    activeIndex === index ? "opacity-100" : "opacity-40"
+                    activeIndex === index
+                      ? "opacity-100"
+                      : "lg:opacity-40 opacity-100"
                   }`}
                 >
                   <div className="flex flex-col gap-5">
@@ -165,7 +171,8 @@ export default function HowItWorks() {
                       {feature.description}
                     </p>
                     <p className="text-blue-400 font-semibold">
-                      {">> "}{feature.highlight}
+                      {">> "}
+                      {feature.highlight}
                     </p>
                     {feature.cta && (
                       <button className="mt-3 w-fit inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-black font-semibold hover:bg-white/90 transition-colors">
@@ -212,7 +219,6 @@ export default function HowItWorks() {
 
               {/* Counter */}
               <div className="mt-6 flex items-center justify-end">
-        
                 <div className="flex gap-2">
                   {features.map((_, index) => (
                     <div
