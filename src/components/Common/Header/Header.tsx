@@ -7,10 +7,7 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 
 const menuItems = [
-  { name: "Features", href: "#link" },
-  { name: "Solution", href: "#link" },
   { name: "Pricing", href: "/pricing" },
-  { name: "About", href: "#link" },
 ];
 
 export const HeroHeader = () => {
@@ -53,7 +50,6 @@ export const HeroHeader = () => {
                   className="object-contain h-[40px] w-auto"
                 />
               </Link>
-
               {/* Mobile Menu Button */}
               <button
                 onClick={() => setMenuState(!menuState)}
@@ -87,9 +83,9 @@ export const HeroHeader = () => {
             {/* Buttons + Mobile Menu */}
             <div
               className={cn(
-                "bg-background lg:flex hidden w-fit items-center justify-end gap-4 rounded-3xl border-transparent p-0 shadow-none",
+                "lg:flex hidden w-fit items-center justify-end gap-4 rounded-3xl border-transparent p-0 shadow-none",
                 menuState &&
-                  "absolute top-[100%] left-0 w-full flex flex-col space-y-4 border p-6 rounded-2xl shadow-2xl lg:hidden"
+                  "absolute top-[100%] left-0 w-full flex flex-col space-y-4 bg-background border p-6 rounded-2xl shadow-2xl lg:hidden"
               )}
             >
               {/* Mobile Links */}
@@ -108,18 +104,34 @@ export const HeroHeader = () => {
                 </ul>
               )}
 
-              {/* Login / Signup Buttons */}
-              <div className="flex flex-col space-y-3 sm:flex-row sm:gap-3 sm:space-y-0 md:w-fit">
-                <Button asChild variant="outline" size="sm">
-                  <Link href="https://app.rhinontech.com/auth/login">
-                    Login
-                  </Link>
-                </Button>
-                <Button asChild size="sm">
-                  <Link href="https://app.rhinontech.com/auth/signup">
-                    Sign Up
-                  </Link>
-                </Button>
+              {/* CTA Buttons */}
+              <div className="flex flex-col sm:flex-row gap-3 w-full sm:w-auto">
+                {/* Book a Demo Button */}
+                <div className="w-full sm:w-auto flex bg-foreground/10 rounded-[16px] border p-1 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:bg-foreground/20">
+                  <Button
+                    asChild
+                    size="sm"
+                    className="flex-1 sm:flex-initial h-[42px] rounded-xl px-5 text-sm font-medium bg-blue-900 hover:bg-blue-900 text-white transition-all duration-300 hover:text-white"
+                  >
+                    <Link href="#link">
+                      <span className="text-nowrap">Book a Demo</span>
+                    </Link>
+                  </Button>
+                </div>
+
+                {/* Get Started Button */}
+                <div className="w-full sm:w-auto flex  p-1 transition-all duration-300 hover:scale-105 hover:shadow-lg ">
+                  <Button
+                    asChild
+                    size="sm"
+                    variant="ghost"
+                    className="flex-1 sm:flex-initial h-[42px] rounded-xl px-5 text-sm font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
+                  >
+                    <Link href="https://app.rhinontech.com/auth/signup">
+                      <span className="text-nowrap">Get Started</span>
+                    </Link>
+                  </Button>
+                </div>
               </div>
             </div>
           </div>

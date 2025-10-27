@@ -4,6 +4,12 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedGroup } from "@/components/ui/animated-group";
 import ShimmerBadge from "./ShimmerBadge";
+import { Bangers } from "next/font/google";
+
+const bangers = Bangers({
+  weight: "400",
+  subsets: ["latin"],
+});
 
 const transitionVariants = {
   item: {
@@ -77,14 +83,26 @@ export function HeroSection() {
             </div>
 
             {/* HERO CONTENT */}
-            <div className="mx-auto max-w-5xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
+            <div className="mx-auto max-w-7xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
-                <h1 className="mt-8 max-w-5xl mx-auto bg-gradient-text-radial bg-clip-text text-transparent text-balance text-3xl md:text-7xl lg:mt-16 xl:text-[5.25rem] font-semibold pb-2.5">
-                  Rhinon is the only tool you need for customer engagement and
-                  growth
+
+                <h1
+                  className="mt-6 lg:mt-8 max-w-7xl mx-auto 
+               bg-gradient-text-radial bg-clip-text text-transparent text-balance 
+               text-3xl sm:text-4xl md:text-5xl lg:text-[4.25rem] 
+               font-bold leading-snug sm:leading-tight md:leading-[65px] 
+               pb-3 px-4"
+                >
+             Rhinon :
+                  All-in-One Customer Growth Platform
                 </h1>
-                <p className="mx-auto mt-8 max-w-2xl text-balance text-lg">
+
+                <p
+                  className="mx-auto text-gray-300 mt-4 sm:mt-5 max-w-3xl text-balance 
+               text-base sm:text-lg md:text-xl lg:text-[22px] 
+               leading-relaxed sm:leading-normal px-4"
+                >
                   Meet the AI system that unifies chat, CRM and support. Capture
                   leads, resolve queries and grow faster
                 </p>
@@ -103,17 +121,17 @@ export function HeroSection() {
                   },
                   ...transitionVariants,
                 }}
-                className="mt-12 flex flex-col md:flex-row items-center justify-center gap-2 w-full px-0 md:px-4"
+                className="mt-8 flex flex-col md:flex-row items-center justify-center gap-4 w-full px-0 md:px-4"
               >
                 {/* First Button */}
                 <div
                   key={2}
-                  className="w-full md:w-auto flex bg-foreground/10 rounded-[14px] border p-0.5 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:bg-foreground/20"
+                  className="w-full md:w-auto flex bg-foreground/10 rounded-[16px] border p-1 transition-all duration-300 hover:scale-105 hover:shadow-lg hover:bg-foreground/20"
                 >
                   <Button
                     asChild
                     size="lg"
-                    className="flex-1 sm:w-full w-[300px] rounded-xl px-5 text-base bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
+                    className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl  px-7 sm:px-12 text-lg font-medium bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
                   >
                     <Link href="#link">
                       <span className="text-nowrap">Try for Free</span>
@@ -122,13 +140,12 @@ export function HeroSection() {
                 </div>
 
                 {/* Second Button */}
-
                 <div key={1} className="w-full md:w-auto flex">
                   <Button
                     asChild
                     size="lg"
                     variant="ghost"
-                    className="flex-1 sm:w-full w-[300px]  h-10.5 rounded-xl px-5 border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
+                    className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
                   >
                     <Link href="#link">
                       <span className="text-nowrap">Contact Sales</span>
@@ -155,7 +172,7 @@ export function HeroSection() {
               <div className="relative mt-8 overflow-hidden px-2 sm:mt-12 md:mt-20">
                 <div
                   aria-hidden
-                  className="bg-gradient-to-b to-background absolute inset-0 z-10 from-transparent from-35%"
+                  // className="bg-gradient-to-b to-background absolute inset-0 z-10 from-transparent from-35%"
                 />
                 <div className="inset-shadow-2xs dark:inset-shadow-white/20 bg-background relative mx-auto max-w-6xl overflow-hidden rounded-2xl border p-4 shadow-lg shadow-zinc-950/15">
                   <img

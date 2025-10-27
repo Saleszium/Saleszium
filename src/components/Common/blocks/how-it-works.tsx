@@ -4,6 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Bot, MessageSquare, Share2, Database, BarChart3 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
+import { AnimatedContainer } from "./feature-cards-demo";
 
 interface Feature {
   id: number;
@@ -37,6 +38,7 @@ const features: Feature[] = [
     description:
       "Behavioral targeting and smart triggers (scroll depth, time on page, exit intent) deliver tailored offers, resources, or recommendations automatically.",
     highlight: "Turn passive visitors into engaged prospects",
+    cta: "Try Now",
     icon: <MessageSquare className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=800&h=600&fit=crop",
@@ -48,6 +50,7 @@ const features: Feature[] = [
     description:
       "Route your leads to sales, support, or marketing teams based on their journey stage.",
     highlight: "Faster response, higher conversions, zero miscommunication",
+    cta: "Try Now",
     icon: <Share2 className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
@@ -59,6 +62,7 @@ const features: Feature[] = [
     description:
       "Track conversations, deals, and customer data in one view. Run automated email or AI-assisted outreach to nurture leads through your pipeline.",
     highlight: "From first chat to deal close — fully connected",
+    cta: "Try Now",
     icon: <Database className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1581091870627-3a506c8a06c0?w=800&h=600&fit=crop",
@@ -70,6 +74,7 @@ const features: Feature[] = [
     description:
       "Monitor your website’s SEO health, track campaign performance, and get actionable insights on lead flow and conversions.",
     highlight: "Continuous optimization, powered by data",
+    cta: "Try Now",
     icon: <BarChart3 className="w-6 h-6" />,
     imageSrc:
       "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop",
@@ -112,25 +117,23 @@ export default function HowItWorks() {
   return (
     <div className="relative text-white py-20 mx-auto w-full max-w-6xl">
       <div className="container mx-auto px-4">
-        {/* Header */}
-        <div className="text-center mb-20">
+        <AnimatedContainer className="mx-auto max-w-3xl text-center pb-6">
           <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/5 border border-white/10 mb-6">
             <span className="w-2 h-2 rounded-full bg-blue-500 animate-pulse" />
             <span className="text-sm text-gray-400">Workflow</span>
           </div>
-          <h2 className="text-3xl md:text-6xl font-bold mb-6 bg-gradient-to-r from-white via-gray-300 to-gray-500 bg-clip-text text-transparent">
+          <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
             How Rhinontech Works
           </h2>
-          <p className="text-xl text-gray-400 max-w-2xl mx-auto">
+          <p className="text-muted-foreground text-base md:text-lg tracking-wide">
             From first chat to closed deal — one AI layer powers your entire
             customer journey
           </p>
-        </div>
-
+        </AnimatedContainer>
         {/* Main Content */}
         <div className="grid lg:grid-cols-2 gap-16 max-w-7xl mx-auto">
           {/* Left - Scrolling Cards */}
-          <div className="space-y-16">
+          <div className="space-y-2 sm:space-y-16">
             {features.map((feature, index) => (
               <div
                 key={feature.id}
@@ -141,7 +144,9 @@ export default function HowItWorks() {
               >
                 <div
                   className={`w-full transition-all duration-500 ${
-                    activeIndex === index ? "opacity-100" : "opacity-40"
+                    activeIndex === index
+                      ? "opacity-100"
+                      : "lg:opacity-40 opacity-100"
                   }`}
                 >
                   <div className="flex flex-col gap-5">
@@ -166,6 +171,7 @@ export default function HowItWorks() {
                       {feature.description}
                     </p>
                     <p className="text-blue-400 font-semibold">
+                      {">> "}
                       {feature.highlight}
                     </p>
                     {feature.cta && (
@@ -212,16 +218,7 @@ export default function HowItWorks() {
               </div>
 
               {/* Counter */}
-              <div className="mt-6 flex items-center justify-between">
-                <div className="text-sm text-gray-500">
-                  <span className="text-3xl font-bold text-white">
-                    {String(activeIndex + 1).padStart(2, "0")}
-                  </span>
-                  <span className="text-gray-600">
-                    {" "}
-                    / {String(features.length).padStart(2, "0")}
-                  </span>
-                </div>
+              <div className="mt-6 flex items-center justify-end">
                 <div className="flex gap-2">
                   {features.map((_, index) => (
                     <div
