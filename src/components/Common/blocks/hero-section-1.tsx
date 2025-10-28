@@ -74,16 +74,16 @@ export function HeroSection() {
             />
 
             {/* Floating icon */}
-            <div className="absolute right-[20%] top-5 animate-spin-slow">
+            <div className="absolute right-[5%] top-5">
               <img
-                src="https://rhinontech.com/assets/metallic-4J6O_pZt.png"
+                src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
                 alt=""
-                className="w-54 h-54"
+                className="w-96 h-96"
               />
             </div>
 
             {/* HERO CONTENT */}
-            <div className="mx-auto max-w-7xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
+            <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
 
@@ -94,8 +94,7 @@ export function HeroSection() {
                font-bold leading-snug sm:leading-tight md:leading-[65px] 
                pb-3 px-4"
                 >
-             Rhinon :
-                  All-in-One Customer Growth Platform
+                  Rhinon : All-in-One Customer Growth Platform
                 </h1>
 
                 <p
@@ -153,6 +152,15 @@ export function HeroSection() {
                   </Button>
                 </div>
               </AnimatedGroup>
+            </div>
+            
+            {/* Floating icon */}
+            <div className="absolute left-[10%] top-[480px] -z-10">
+              <img
+                src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%282%29.png"
+                alt=""
+                className="w-96 h-96"
+              />
             </div>
 
             {/* IMAGE MOCKUP */}
