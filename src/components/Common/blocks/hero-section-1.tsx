@@ -94,8 +94,7 @@ export function HeroSection() {
                font-bold leading-snug sm:leading-tight md:leading-[65px] 
                pb-3 px-4"
                 >
-             Rhinon :
-                  All-in-One Customer Growth Platform
+                  Rhinon : All-in-One Customer Growth Platform
                 </h1>
 
                 <p
@@ -176,8 +175,8 @@ export function HeroSection() {
                 />
                 <div className="inset-shadow-2xs dark:inset-shadow-white/20 bg-background relative mx-auto max-w-6xl overflow-hidden rounded-2xl border p-4 shadow-lg shadow-zinc-950/15">
                   <img
-                    className="bg-background aspect-15/8 relative hidden rounded-2xl dark:block"
-                    src="/assets/dashboardimg.png"
+                    className="bg-background aspect-15/8 relative hidden rounded-md  dark:block"
+                    src="/assets/rhinon-dashboard.png"
                     alt="app screen"
                     width="2700"
                     height="1440"

@@ -65,7 +65,7 @@ const features: Feature[] = [
     cta: "Try Now",
     icon: <Database className="w-6 h-6" />,
     imageSrc:
-      "https://images.unsplash.com/photo-1581091870627-3a506c8a06c0?w=800&h=600&fit=crop",
+      "/assets/step4.png",
   },
   {
     id: 5,
@@ -77,7 +77,7 @@ const features: Feature[] = [
     cta: "Try Now",
     icon: <BarChart3 className="w-6 h-6" />,
     imageSrc:
-      "https://images.unsplash.com/photo-1554224155-8d04cb21cd6c?w=800&h=600&fit=crop",
+      "/assets/step5.png",
   },
 ];
 
@@ -190,7 +190,7 @@ export default function HowItWorks() {
           {/* Right - Sticky Image */}
           <div className="relative lg:block hidden">
             <div ref={imageContainerRef} className="sticky top-32 h-[550px]">
-              <div className="relative w-full h-full rounded-2xl overflow-hidden">
+              <div className="relative w-full h-[93%] rounded-2xl overflow-hidden">
                 {features.map((feature, index) => (
                   <div
                     key={feature.id}
@@ -205,14 +205,6 @@ export default function HowItWorks() {
                       alt={feature.title}
                       className="w-full h-full object-cover"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-black/20 to-transparent" />
-                    <div
-                      className={`absolute inset-0 transition-opacity duration-700 ${
-                        activeIndex === index ? "opacity-100" : "opacity-0"
-                      }`}
-                    >
-                      <div className="absolute inset-0 bg-gradient-to-br from-blue-500/20 to-purple-600/20" />
-                    </div>
                   </div>
                 ))}
               </div>
