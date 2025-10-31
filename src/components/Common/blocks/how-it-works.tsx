@@ -45,7 +45,7 @@ const features: Feature[] = [
   },
   {
     id: 3,
-    title: "Step 3: Route & Assign",
+    title: "Step 3: Role & Assign",
     subtitle: "The right leads to the right person. Instantly.",
     description:
       "Route your leads to sales, support, or marketing teams based on their journey stage.",
@@ -64,8 +64,7 @@ const features: Feature[] = [
     highlight: "From first chat to deal close — fully connected",
     cta: "Try Now",
     icon: <Database className="w-6 h-6" />,
-    imageSrc:
-      "/assets/step4.png",
+    imageSrc: "/assets/step4.png",
   },
   {
     id: 5,
@@ -76,8 +75,7 @@ const features: Feature[] = [
     highlight: "Continuous optimization, powered by data",
     cta: "Try Now",
     icon: <BarChart3 className="w-6 h-6" />,
-    imageSrc:
-      "/assets/step5.png",
+    imageSrc: "/assets/step5.png",
   },
 ];
 
