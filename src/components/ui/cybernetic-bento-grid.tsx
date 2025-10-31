@@ -1,6 +1,7 @@
 "use client";
 import React, { useEffect, useRef } from "react";
 import { AnimatedContainer } from "../Common/blocks/feature-cards-demo";
+import Image from "next/image";
 
 // Reusable BentoItem component
 const BentoItem = ({
@@ -51,8 +52,8 @@ export const CyberneticBentoGrid = () => {
             </h2>
           </AnimatedContainer>
 
-          <div className="bento-grid">
-            <BentoItem className="col-span-2 row-span-2 flex flex-col justify-between">
+        <div className="bento-grid">
+              <BentoItem className="col-span-2 row-span-2 flex flex-col justify-between">
               <div>
                 <h2 className="text-2xl font-bold text-foreground">
                   AI Support Chatbot
@@ -61,8 +62,12 @@ export const CyberneticBentoGrid = () => {
                   Handles all customer queries across website
                 </p>
               </div>
-              <div className="mt-4 h-48 bg-muted rounded-lg flex items-center justify-center text-muted-foreground">
-                Chart Placeholder
+              <div className="mt-4 w-full overflow-hidden rounded-xl">
+                <img
+                  src="/assets/chatbot2.png"
+                  alt="AI Support Chatbot Interface"
+                  className="w-full h-full object-cover"
+                />
               </div>
             </BentoItem>
             <BentoItem>
@@ -82,6 +87,14 @@ export const CyberneticBentoGrid = () => {
                 Targeted campaigns to engage website visitors based on
                 behavioral signals
               </p>
+
+              <div className="mt-4 w-full">
+                <img
+                  src="/assets/campaign2.png"
+                  alt="Smart Campaigns Dashboard"
+                  className="rounded-xl w-full h-auto object-cover"
+                />
+              </div>
             </BentoItem>
             <BentoItem className="row-span-2">
               <h2 className="text-xl font-bold text-foreground">
@@ -90,6 +103,13 @@ export const CyberneticBentoGrid = () => {
               <p className="mt-2 text-muted-foreground text-sm">
                 Centralized CRM to manage all contacts, deals, and interactions
               </p>
+              <div className="mt-4 w-full">
+                <img
+                  src="/assets/crm2.png"
+                  alt="CRM Dashboard"
+                  className="rounded-xl w-full h-auto object-cover"
+                />
+              </div>
             </BentoItem>
             <BentoItem className="col-span-2">
               <h2 className="text-xl font-bold text-foreground">
