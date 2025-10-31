@@ -78,12 +78,13 @@ export function HeroSection() {
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
                 alt=""
+                loading="lazy"
                 className="w-96 h-96"
               />
             </div>
 
             {/* HERO CONTENT */}
-            <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-lg rounded-2xl text-center">
+            <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-md rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
 
@@ -159,11 +160,12 @@ export function HeroSection() {
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%282%29.png"
                 alt=""
+                loading="lazy"
                 className="w-96 h-96"
               />
             </div>
 
-            {/* IMAGE MOCKUP */}
+            {/* IMAGE MOCKUP - FIXED BACKDROP BLUR */}
             <AnimatedGroup
               variants={{
                 container: {
@@ -178,13 +180,10 @@ export function HeroSection() {
               }}
             >
               <div className="relative mt-8 overflow-hidden px-2 sm:mt-12 md:mt-20">
-                <div
-                  aria-hidden
-                  // className="bg-gradient-to-b to-background absolute inset-0 z-10 from-transparent from-35%"
-                />
-                <div className="inset-shadow-2xs dark:inset-shadow-white/20 bg-background relative mx-auto max-w-6xl overflow-hidden rounded-2xl border p-4 shadow-lg shadow-zinc-950/15">
+
+                <div className=" backdrop-blur-md rounded-2xl relative mx-auto max-w-6xl overflow-hidden p-2 sm:p-4 shadow-lg border border-white/20">
                   <img
-                    className="bg-background aspect-15/8 relative hidden rounded-md  dark:block"
+                    className="aspect-15/8 relative hidden rounded-md dark:block"
                     src="/assets/rhinon-dashboard.png"
                     alt="app screen"
                     width="2700"
@@ -194,6 +193,7 @@ export function HeroSection() {
                     className="z-2 border-border/25 aspect-15/8 relative rounded-2xl border dark:hidden"
                     src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=2700&h=1440&fit=crop&crop=center"
                     alt="app screen"
+                    loading="lazy"
                     width="2700"
                     height="1440"
                   />
