@@ -64,7 +64,7 @@ export const CyberneticBentoGrid = () => {
               </div>
               <div className="mt-4 w-full overflow-hidden rounded-xl">
                 <img
-                  src="/assets/chatbot2.png"
+                  src="/assets/b3.png"
                   alt="AI Support Chatbot Interface"
                   className="w-full h-full object-cover"
                 />
@@ -90,7 +90,7 @@ export const CyberneticBentoGrid = () => {
 
               <div className="mt-4 w-full">
                 <img
-                  src="/assets/campaign2.png"
+                  src="/assets/b1.png"
                   alt="Smart Campaigns Dashboard"
                   className="rounded-xl w-full h-auto object-cover"
                 />
@@ -105,7 +105,7 @@ export const CyberneticBentoGrid = () => {
               </p>
               <div className="mt-4 w-full">
                 <img
-                  src="/assets/crm2.png"
+                  src="/assets/b2.png"
                   alt="CRM Dashboard"
                   className="rounded-xl w-full h-auto object-cover"
                 />
