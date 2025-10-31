@@ -28,8 +28,7 @@ const features: Feature[] = [
       "No visitor left unattended. Every chat becomes a qualified lead.",
     cta: "Try Now",
     icon: <Bot className="w-6 h-6" />,
-    imageSrc:
-      "https://images.unsplash.com/photo-1581090700227-1e37b190418e?w=800&h=600&fit=crop",
+    imageSrc: "/assets/stepone.png",
   },
   {
     id: 2,
@@ -40,8 +39,7 @@ const features: Feature[] = [
     highlight: "Turn passive visitors into engaged prospects",
     cta: "Try Now",
     icon: <MessageSquare className="w-6 h-6" />,
-    imageSrc:
-      "https://images.unsplash.com/photo-1531497865144-0464ef8fb9a9?w=800&h=600&fit=crop",
+    imageSrc: "/assets/steptwo.png",
   },
   {
     id: 3,
@@ -52,8 +50,7 @@ const features: Feature[] = [
     highlight: "Faster response, higher conversions, zero miscommunication",
     cta: "Try Now",
     icon: <Share2 className="w-6 h-6" />,
-    imageSrc:
-      "https://images.unsplash.com/photo-1552664730-d307ca884978?w=800&h=600&fit=crop",
+    imageSrc: "/assets/stepthree.png",
   },
   {
     id: 4,
@@ -64,7 +61,7 @@ const features: Feature[] = [
     highlight: "From first chat to deal close — fully connected",
     cta: "Try Now",
     icon: <Database className="w-6 h-6" />,
-    imageSrc: "/assets/step4.png",
+    imageSrc: "/assets/stepfour.png",
   },
   {
     id: 5,
@@ -75,7 +72,7 @@ const features: Feature[] = [
     highlight: "Continuous optimization, powered by data",
     cta: "Try Now",
     icon: <BarChart3 className="w-6 h-6" />,
-    imageSrc: "/assets/step5.png",
+    imageSrc: "/assets/stepfive.png",
   },
 ];
 
