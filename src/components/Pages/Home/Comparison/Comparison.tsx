@@ -1,7 +1,5 @@
 "use client";
 
-import { Check, X, Sparkles, ShieldAlert, AlertTriangle } from "lucide-react";
-
 export default function ComparisonSection() {
   const comparisonData = [
     {
@@ -81,19 +79,16 @@ export default function ComparisonSection() {
       label: "Overall Verdict",
       rhinon: (
         <div className="flex items-center justify-center gap-2">
-          <Sparkles className="text-pink-400 w-5 h-5" />
           <span>Unified, smart, and built for modern lean teams</span>
         </div>
       ),
       generic: (
         <div className="flex items-center justify-center gap-2">
-          <ShieldAlert className="text-green-400 w-5 h-5" />
           <span>Reliable but rigid and expensive</span>
         </div>
       ),
       multiple: (
         <div className="flex items-center justify-center gap-2">
-          <AlertTriangle className="text-yellow-400 w-5 h-5" />
           <span>Flexible but inefficient and unscalable</span>
         </div>
       ),

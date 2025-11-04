@@ -1,24 +1,23 @@
-import { HeroSection } from "@/components/Common/blocks/hero-section-1";
-import FeatureCardsDemo from "@/components/Common/blocks/feature-cards-demo";
-import BentoGridDemo from "@/components/Common/blocks/bento-grid-demo";
-import TestimonialsSection2 from "@/components/ui/testimonial2";
-import Faq from "@/components/ui/Faq";
-import HowItWorks from "@/components/Common/blocks/how-it-works";
-import ComparisonSection from "@/components/Common/blocks/comparison-table";
-import ContactSales from "@/components/Common/blocks/contact-sales";
-import InfiniteCompany from "@/components/Common/blocks/infinite-company";
+import { HeroSection } from "./HeroSection/HeroSection";
+
+import Perks from "./Perks/Perks";
+import HowItWorks from "./HowItWorks/HowItWorks";
+import ComparisonSection from "./Comparison/Comparison";
+import ContactSales from "./ContactSales/ContactSales";
+import Faq from "./Faq/Faq";
+import Testimonials from "./Testimonials/Testimonials";
+import Features from "./FeatureCards/FeatureCards";
 
 export default function HomePage() {
   return (
     <div className="flex flex-col gap-24 relative">
       <HeroSection />
-      {/* <InfiniteCompany/> */}
-      <BentoGridDemo />
-      <FeatureCardsDemo />
+      <Perks/>
+      <Features />
       <HowItWorks/>
       <ComparisonSection/>
       <ContactSales/>
-      <TestimonialsSection2 />
+      <Testimonials />
       <Faq />
     </div>
   );

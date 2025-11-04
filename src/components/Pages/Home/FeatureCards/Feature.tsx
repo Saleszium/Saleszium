@@ -1,6 +1,6 @@
 "use client";
 import { motion, useReducedMotion } from "framer-motion";
-import { FeatureCard } from "@/components/ui/grid-feature-cards";
+import { FeatureCard } from "./FeatureCard";
 import { Users, Megaphone, TrendingUp } from "lucide-react";
 
 const features = [
@@ -28,8 +28,7 @@ export default function FeatureCardsDemo() {
     <div className="mx-auto w-full max-w-6xl space-y-12 px-4">
       <AnimatedContainer className="mx-auto max-w-5xl text-center mb-6">
         <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
-          Built for teams driving
-          customer growth
+          Built for teams driving customer growth
         </h2>
         <p className="text-muted-foreground text-base md:text-lg tracking-wide">
           Rhinon brings teams together on one platform — so every conversation

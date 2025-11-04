@@ -2,7 +2,7 @@
 
 import React, { useId } from "react";
 import { motion } from "framer-motion";
-import { AnimatedContainer } from "../Common/blocks/feature-cards-demo";
+import { AnimatedContainer } from "@/components/Pages/Home/common/Animated-container";
 
 /* Tiny className merger */
 function cn(...classes: Array<string | false | null | undefined>) {
@@ -129,8 +129,7 @@ const testimonials: Testimonial[] = [
   },
 ];
 
-/* Testimonials Section with infinite scroll & edge shadows */
-export default function TestimonialsSection2() {
+export default function Testimonials() {
   return (
     <section className="relative w-full px-4  bg-neutral-950 text-neutral-100">
       {/* Header */}
