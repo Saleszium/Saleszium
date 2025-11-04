@@ -187,7 +187,7 @@ export default function Footer() {
       </footer>
       <img
         src="/assets/footer.png"
-        alt=""
+        alt="footer"
         className="absolute top-0 left-0 w-full h-full object-cover object-top -z-10"
       />
     </div>

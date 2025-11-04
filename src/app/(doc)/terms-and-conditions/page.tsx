@@ -1,3 +1,47 @@
+export const metadata = {
+  title: "Terms & Conditions – Rhinon AI Chat & Customer Growth Platform",
+  description:
+    "Read Rhinon's Terms and Conditions to understand your rights, responsibilities, and usage policies for our AI chatbot and CRM automation platform.",
+  keywords: [
+    "Rhinon terms and conditions",
+    "Rhinon AI chatbot terms",
+    "Rhinon CRM policies",
+    "Rhinon AI legal",
+    "AI chatbot service agreement",
+    "Rhinon platform terms",
+    "Rhinon privacy and terms",
+    "AI automation policy Rhinon",
+  ],
+  robots:
+    "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  alternates: {
+    canonical: "https://rhinontech.com/terms-and-conditions",
+  },
+  openGraph: {
+    locale: "en_GB",
+    type: "article",
+    title: "Terms & Conditions – Rhinon AI Chat Platform",
+    description:
+      "Understand the legal terms and usage conditions for Rhinon’s AI chatbot and customer automation services.",
+    url: "https://rhinontech.com/terms-and-conditions",
+    siteName: "Rhinon",
+    images: [
+      {
+        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+        width: 1200,
+        height: 630,
+        alt: "Rhinon Terms and Conditions Page",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rhinon Terms & Conditions | AI Chat Platform",
+    description:
+      "Explore Rhinon’s Terms and Conditions for responsible use of our AI chatbot and CRM automation services.",
+  },
+};
+
 export default function TermsAndConditions() {
   return (
     <div className="min-h-screen bg-background py-12 px-4 sm:px-6 lg:px-8">
@@ -6,11 +50,13 @@ export default function TermsAndConditions() {
         <h1 className="text-4xl font-bold text-white mb-4">
           Terms and Conditions
         </h1>
-        
+
         <p className="text-gray-300 mb-8">
-          Welcome to <span className="font-semibold text-white">Rhinon Tech</span>! 
-          These terms and conditions govern your use of our website and services. 
-          By accessing or using our platform, you agree to comply with the terms outlined below:
+          Welcome to{" "}
+          <span className="font-semibold text-white">Rhinon Tech</span>! These
+          terms and conditions govern your use of our website and services. By
+          accessing or using our platform, you agree to comply with the terms
+          outlined below:
         </p>
 
         {/* Section 1 */}
@@ -26,7 +72,7 @@ export default function TermsAndConditions() {
             <li className="flex items-start">
               <span className="text-blue-400 mr-2">•</span>
               <span>
-                Unauthorized use of our services, including reverse engineering 
+                Unauthorized use of our services, including reverse engineering
                 or unauthorized data extraction, is strictly prohibited.
               </span>
             </li>
@@ -42,14 +88,14 @@ export default function TermsAndConditions() {
             <li className="flex items-start">
               <span className="text-blue-400 mr-2">•</span>
               <span>
-                All content, trademarks, and technology provided by Rhinon Tech 
+                All content, trademarks, and technology provided by Rhinon Tech
                 are the exclusive property of the company.
               </span>
             </li>
             <li className="flex items-start">
               <span className="text-blue-400 mr-2">•</span>
               <span>
-                You may not reproduce, distribute, or modify any part of our 
+                You may not reproduce, distribute, or modify any part of our
                 platform without prior consent.
               </span>
             </li>
@@ -65,7 +111,7 @@ export default function TermsAndConditions() {
             <li className="flex items-start">
               <span className="text-blue-400 mr-2">•</span>
               <span>
-                Rhinon Tech is not liable for indirect, incidental, or 
+                Rhinon Tech is not liable for indirect, incidental, or
                 consequential damages arising from service usage.
               </span>
             </li>
@@ -81,8 +127,8 @@ export default function TermsAndConditions() {
             <li className="flex items-start">
               <span className="text-blue-400 mr-2">•</span>
               <span>
-                Rhinon Tech reserves the right to update these terms at any time. 
-                Please review them periodically.
+                Rhinon Tech reserves the right to update these terms at any
+                time. Please review them periodically.
               </span>
             </li>
           </ul>
@@ -92,8 +138,8 @@ export default function TermsAndConditions() {
         <div className="mt-12 pt-8 border-t border-gray-700">
           <p className="text-gray-300">
             For inquiries, contact us at:{" "}
-            <a 
-              href="mailto:support@rhinontech.com" 
+            <a
+              href="mailto:support@rhinontech.com"
               className="text-blue-400 hover:text-blue-300 font-medium underline"
             >
               support@rhinontech.com
