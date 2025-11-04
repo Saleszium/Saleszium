@@ -1,3 +1,47 @@
+export const metadata = {
+  title: "Return Policy – Rhinon AI Chat & Customer Growth Platform",
+  description:
+    "Read Rhinon’s Return Policy to understand how returns, cancellations, and subscription adjustments work for our AI-powered customer chat, CRM, and automation tools.",
+  keywords: [
+    "Rhinon return policy",
+    "AI chatbot return policy",
+    "Rhinon subscription returns",
+    "Rhinon AI chat platform policy",
+    "Rhinon CRM return",
+    "AI customer support policy",
+    "Rhinon SaaS returns",
+    "Rhinon AI billing and return terms",
+  ],
+  robots:
+    "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  alternates: {
+    canonical: "https://rhinontech.com/return-policy",
+  },
+  openGraph: {
+    locale: "en_GB",
+    type: "article",
+    title: "Return Policy – Rhinon AI Chat Platform",
+    description:
+      "Learn about Rhinon’s return and cancellation policy for AI chatbot and CRM automation subscriptions.",
+    url: "https://rhinontech.com/return-policy",
+    siteName: "Rhinon",
+    images: [
+      {
+        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+        width: 1200,
+        height: 630,
+        alt: "Rhinon Return Policy Page",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Rhinon Return Policy | AI Chat & CRM Platform",
+    description:
+      "Understand Rhinon’s return and cancellation guidelines for AI chat, CRM, and automation solutions.",
+  },
+};
+
 export default function ReturnPolicy() {
   return (
     <div className="min-h-screen bg-background py-12 px-4 sm:px-6 lg:px-8">

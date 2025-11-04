@@ -6,9 +6,9 @@ export default function ContactSales() {
   return (
     <div className="flex flex-col md:flex-row justify-between items-center max-w-5xl mx-auto  px-4 md:px-0 gap-6">
       <div className="text-center md:text-left mb-6 md:mb-0">
-        <h1 className="text-3xl sm:text-4xl font-semibold">
+        <h2 className="text-3xl sm:text-4xl font-semibold">
           See how your team can grow with Rhinon
-        </h1>
+        </h2>
       </div>
       <div className="flex flex-col sm:flex-row gap-4">
         {/* Book a Demo Button */}
