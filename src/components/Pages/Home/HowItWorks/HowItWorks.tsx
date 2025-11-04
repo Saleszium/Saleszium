@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from "react";
 import { Bot, MessageSquare, Share2, Database, BarChart3 } from "lucide-react";
 import { Badge } from "@/components/ui/badge";
 import Link from "next/link";
-import { AnimatedContainer } from "./feature-cards-demo";
+import { AnimatedContainer } from "@/components/Pages/Home/common/Animated-container";
 
 interface Feature {
   id: number;

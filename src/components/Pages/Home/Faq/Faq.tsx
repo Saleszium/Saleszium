@@ -3,7 +3,7 @@
 import React from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { cn } from "@/lib/utils";
-import { AnimatedContainer } from "../Common/blocks/feature-cards-demo";
+import { AnimatedContainer } from "@/components/Pages/Home/common/Animated-container";
 
 type FAQ = {
   q: string;
@@ -62,7 +62,7 @@ const DEFAULT_FAQS: FAQ[] = [
 
 export default function Faq({
   title = "Frequently Asked Questions",
-  description = "Answers to common questions about our platform, pricing, and support.",
+  description = "Answers to common questions about our platform, pricing, and support. 3",
   faqs = DEFAULT_FAQS,
   className,
 }: FAQSectionProps) {

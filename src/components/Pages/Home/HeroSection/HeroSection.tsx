@@ -3,7 +3,7 @@ import React from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedGroup } from "@/components/ui/animated-group";
-import ShimmerBadge from "./ShimmerBadge";
+import ShimmerBadge from "../common/ShimmerBadge";
 import { Bangers } from "next/font/google";
 
 const bangers = Bangers({
@@ -77,7 +77,7 @@ export function HeroSection() {
             <div className="absolute right-[5%] top-5">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
-                alt=""
+                alt="header-glass"
                 loading="lazy"
                 className="w-96 h-96"
               />
@@ -87,7 +87,6 @@ export function HeroSection() {
             <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-md rounded-2xl text-center">
               <AnimatedGroup variants={transitionVariants}>
                 <ShimmerBadge />
-
                 <h1
                   className="mt-6 lg:mt-8 max-w-7xl mx-auto 
                bg-gradient-text-radial bg-clip-text text-transparent text-balance 
@@ -154,18 +153,17 @@ export function HeroSection() {
                 </div>
               </AnimatedGroup>
             </div>
-            
+
             {/* Floating icon */}
             <div className="absolute left-[10%] top-[480px] -z-10">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%282%29.png"
-                alt=""
+                alt="header-glass"
                 loading="lazy"
                 className="w-96 h-96"
               />
             </div>
 
-            {/* IMAGE MOCKUP - FIXED BACKDROP BLUR */}
             <AnimatedGroup
               variants={{
                 container: {
@@ -180,7 +178,6 @@ export function HeroSection() {
               }}
             >
               <div className="relative mt-8 overflow-hidden px-2 sm:mt-12 md:mt-20">
-
                 <div className=" backdrop-blur-md rounded-2xl relative mx-auto max-w-6xl overflow-hidden p-2 sm:p-4 shadow-lg border border-white/20">
                   <img
                     className="aspect-15/8 relative hidden rounded-md dark:block"
