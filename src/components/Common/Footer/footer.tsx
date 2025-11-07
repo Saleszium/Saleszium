@@ -60,12 +60,23 @@ const contactInfo = [
   { icon: MapPin, text: data.contact.address, isAddress: true },
 ];
 
-//  backdrop-blur-lg
-
 export default function Footer() {
   return (
     <div className="relative overflow-hidden">
-      <footer className="w-full bg-black/10">
+      {/* Background gradient effects - White only */}
+      <div
+        aria-hidden
+        className="absolute inset-0 pointer-events-none overflow-hidden"
+      >
+        {/* Left white glow */}
+        <div className="absolute -bottom-20 -left-20 w-[500px] h-[500px] bg-white/10 rounded-full blur-[190px]" />
+        {/* Right white glow */}
+        <div className="absolute -bottom-20 -right-20 w-[500px] h-[500px] bg-white/10 rounded-full blur-[190px]" />
+        {/* Center subtle glow */}
+        <div className="absolute bottom-0 left-1/2 -translate-x-1/2 w-[600px] h-[300px] bg-white/8 rounded-full blur-[150px]" />
+      </div>
+
+      <footer className="w-full bg-black/10 relative">
         <div className="mx-auto max-w-screen-xl px-4 pt-16 pb-6 sm:px-6 lg:px-8 lg:pt-24">
           <BackgroundBlurWrapper
             blur="lg"
@@ -80,11 +91,11 @@ export default function Footer() {
                   <img
                     src={data.company.logo || "/placeholder.svg"}
                     alt="logo"
-                    className="h-[40px] w-auto"
+                    className="h-[40px] w-auto transition-transform duration-300 hover:scale-110"
                   />
                 </div>
 
-                <p className="text-foreground/50 mt-6 max-w-md text-center leading-relaxed sm:max-w-xs sm:text-left">
+                <p className="text-foreground/70 mt-6 max-w-md text-center leading-relaxed sm:max-w-xs sm:text-left text-sm">
                   {data.company.description}
                 </p>
 
@@ -93,7 +104,7 @@ export default function Footer() {
                     <li key={label}>
                       <Link
                         href={href}
-                        className="text-primary hover:text-primary/80 transition"
+                        className="text-primary hover:text-primary/80 transition-all duration-300 hover:scale-110 inline-block"
                       >
                         <span className="sr-only">{label}</span>
                         <Icon className="size-6" />
@@ -104,14 +115,16 @@ export default function Footer() {
               </div>
 
               {/* Product, Legal & Support, Contact Us */}
-              <div className="lg:col-span-4 flex flex-col sm:flex-row sm:justify-end sm:gap-12">
+              <div className="lg:col-span-4 flex flex-col sm:flex-row sm:justify-end sm:gap-12 lg:gap-16">
                 <div className="text-center sm:text-left">
-                  <p className="text-lg font-medium">Product</p>
+                  <p className="text-lg font-semibold text-white">
+                    Product
+                  </p>
                   <ul className="mt-8 space-y-4 text-sm">
                     {serviceLinks.map(({ text, href }) => (
                       <li key={text}>
                         <a
-                          className="text-secondary-foreground/70 transition hover:text-secondary-foreground"
+                          className="text-secondary-foreground/70 transition-all duration-300 hover:text-secondary-foreground hover:translate-x-1 inline-block"
                           href={href}
                         >
                           {text}
@@ -121,14 +134,16 @@ export default function Footer() {
                   </ul>
                 </div>
 
-                <div className="text-center sm:text-left">
-                  <p className="text-lg font-medium">Legal & Support</p>
+                <div className="text-center sm:text-left mt-8 sm:mt-0">
+                  <p className="text-lg font-semibold text-white">
+                    Legal & Support
+                  </p>
                   <ul className="mt-8 space-y-4 text-sm">
                     {policyLinks.map(({ text, href }) => (
                       <li key={text}>
                         <a
                           href={href}
-                          className="text-secondary-foreground/70 transition hover:text-secondary-foreground"
+                          className="text-secondary-foreground/70 transition-all duration-300 hover:text-secondary-foreground hover:translate-x-1 inline-block"
                         >
                           {text}
                         </a>
@@ -137,22 +152,24 @@ export default function Footer() {
                   </ul>
                 </div>
 
-                <div className="text-center sm:text-left">
-                  <p className="text-lg font-medium">Contact Us</p>
+                <div className="text-center sm:text-left mt-8 sm:mt-0">
+                  <p className="text-lg font-semibold text-white">
+                    Contact Us
+                  </p>
                   <ul className="mt-8 space-y-4 text-sm">
                     {contactInfo.map(({ icon: Icon, text, isAddress }) => (
                       <li key={text}>
                         <a
-                          className="flex items-center justify-center gap-1.5 sm:justify-start"
+                          className="flex items-center justify-center gap-1.5 sm:justify-start group"
                           href="#"
                         >
-                          <Icon className="text-primary size-5 shrink-0 shadow-sm" />
+                          <Icon className="text-primary size-5 shrink-0 shadow-sm transition-transform duration-300 group-hover:scale-110" />
                           {isAddress ? (
-                            <address className="text-secondary-foreground/70 -mt-0.5 flex-1 not-italic transition">
+                            <address className="text-secondary-foreground/70 -mt-0.5 flex-1 not-italic transition-colors duration-300 group-hover:text-secondary-foreground">
                               {text}
                             </address>
                           ) : (
-                            <span className="text-secondary-foreground/70 flex-1 transition">
+                            <span className="text-secondary-foreground/70 flex-1 transition-colors duration-300 group-hover:text-secondary-foreground">
                               {text}
                             </span>
                           )}
@@ -165,31 +182,26 @@ export default function Footer() {
             </div>
           </BackgroundBlurWrapper>
 
-          <div className="mt-4 border-white/10 pt-6">
-          <BackgroundBlurWrapper
-            blur="lg"
-            overlay="bg-white/30 dark:bg-black/30"
-            rounded="rounded-2xl"
-            padding="p-6"
-          >
-            <div className="text-center sm:flex sm:justify-between sm:text-left">
-              <p className="text-sm">
-                <span className="block sm:inline">All rights reserved.</span>
-              </p>
+          <div className="mt-8 border-white/10 pt-6">
+            <BackgroundBlurWrapper
+              blur="lg"
+              overlay="bg-white/20 dark:bg-black/20"
+              rounded="rounded-2xl"
+              padding="p-6"
+            >
+              <div className="text-center sm:flex sm:justify-between sm:text-left">
+                <p className="text-sm text-foreground/70">
+                  <span className="block sm:inline">All rights reserved.</span>
+                </p>
 
-              <p className="text-secondary-foreground/70 mt-4 text-sm transition sm:order-first sm:mt-0">
-                &copy; 2025 {data.company.name}
-              </p>
-            </div>
+                <p className="text-secondary-foreground/70 mt-4 text-sm transition sm:order-first sm:mt-0">
+                  &copy; 2025 {data.company.name}
+                </p>
+              </div>
             </BackgroundBlurWrapper>
           </div>
         </div>
       </footer>
-      <img
-        src="/assets/footer.png"
-        alt="footer"
-        className="absolute top-0 left-0 w-full h-full object-cover object-top -z-10"
-      />
     </div>
   );
 }

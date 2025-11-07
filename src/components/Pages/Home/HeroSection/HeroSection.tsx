@@ -40,9 +40,14 @@ export function HeroSection() {
           aria-hidden
           className="z-[2] absolute inset-0 pointer-events-none isolate opacity-50 contain-strict hidden lg:block"
         >
+          {/* Left side blurs */}
           <div className="w-[35rem] h-[80rem] -translate-y-[350px] absolute left-0 top-0 -rotate-45 rounded-full bg-[radial-gradient(68.54%_68.72%_at_55.02%_31.46%,hsla(0,0%,85%,.08)_0,hsla(0,0%,55%,.02)_50%,hsla(0,0%,45%,0)_80%)]" />
           <div className="h-[80rem] absolute left-0 top-0 w-56 -rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.06)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)] [translate:5%_-50%]" />
           <div className="h-[80rem] -translate-y-[350px] absolute left-0 top-0 w-56 -rotate-45 bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,85%,.04)_0,hsla(0,0%,45%,.02)_80%,transparent_100%)]" />
+          
+          {/* Right side white light */}
+          <div className="w-[40rem] h-[80rem] -translate-y-[300px] absolute right-0 top-0 rotate-45 rounded-full bg-[radial-gradient(60%_60%_at_50%_50%,hsla(0,0%,100%,.12)_0,hsla(0,0%,100%,.06)_40%,hsla(0,0%,100%,.02)_70%,transparent_100%)]" />
+          <div className="h-[70rem] absolute right-0 top-0 w-64 rotate-45 rounded-full bg-[radial-gradient(50%_50%_at_50%_50%,hsla(0,0%,100%,.08)_0,hsla(0,0%,100%,.03)_60%,transparent_100%)] translate-x-[10%] -translate-y-[40%]" />
         </div>
 
         <section>
@@ -74,14 +79,14 @@ export function HeroSection() {
             />
 
             {/* Floating icon */}
-            <div className="absolute right-[5%] top-5">
+            {/* <div className="absolute right-[5%] top-5">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
                 alt="header-glass"
                 loading="lazy"
                 className="w-96 h-96"
               />
-            </div>
+            </div> */}
 
             {/* HERO CONTENT */}
             <div className="mx-auto max-w-6xl w-full px-4 p-6 backdrop-blur-md rounded-2xl text-center">
@@ -155,14 +160,14 @@ export function HeroSection() {
             </div>
 
             {/* Floating icon */}
-            <div className="absolute left-[10%] top-[480px] -z-10">
+            {/* <div className="absolute left-[10%] top-[480px] -z-10">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%282%29.png"
                 alt="header-glass"
                 loading="lazy"
                 className="w-96 h-96"
               />
-            </div>
+            </div> */}
 
             <AnimatedGroup
               variants={{
