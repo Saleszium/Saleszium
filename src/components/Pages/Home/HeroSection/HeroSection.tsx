@@ -4,12 +4,6 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedGroup } from "@/components/ui/animated-group";
 import ShimmerBadge from "../common/ShimmerBadge";
-import { Bangers } from "next/font/google";
-
-const bangers = Bangers({
-  weight: "400",
-  subsets: ["latin"],
-});
 
 const transitionVariants = {
   item: {
@@ -141,7 +135,7 @@ export function HeroSection() {
                         "_blank"
                       )
                     }
-                    className="cursor-pointer flex-1 sm:w-full w-[340px] h-[50px] rounded-xl  px-7 sm:px-12 text-lg font-medium bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
+                    className="cursor-pointer flex-1 sm:w-full w-[280px] h-[50px] rounded-xl  px-7 sm:px-12 text-lg font-medium bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
                   >
                     <span className="text-nowrap">Try for Free</span>
                   </Button>
@@ -153,7 +147,7 @@ export function HeroSection() {
                     asChild
                     size="lg"
                     variant="ghost"
-                    className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
+                    className="flex-1 sm:w-full w-[280px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
                   >
                     <Link href="/book-demo">
                       <span className="text-nowrap">Contact Sales</span>

@@ -7,6 +7,8 @@ import { cn } from "@/lib/utils";
 import Image from "next/image";
 
 const menuItems = [
+  { name: "Home", href: "/" },
+  { name: "Features", href: "/feature" },
   { name: "Pricing", href: "/pricing" },
 ];
 

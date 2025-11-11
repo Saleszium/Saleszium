@@ -45,7 +45,7 @@ const aboutLinks = [
 ];
 
 const serviceLinks = [
-  // { text: "Feature", href: "/feature" },
+  { text: "Feature", href: "/feature" },
   { text: "Pricing", href: "/pricing" },
 ];
 
