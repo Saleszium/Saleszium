@@ -176,7 +176,7 @@ export default function Faq({
         >
           Still have questions?{" "}
           <a
-            href="#contact"
+            href="/book-demo"
             className="underline decoration-white/40 underline-offset-4 hover:decoration-white/80"
           >
             Contact our team

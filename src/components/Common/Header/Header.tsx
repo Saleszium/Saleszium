@@ -113,7 +113,7 @@ export const HeroHeader = () => {
                     size="sm"
                     className="flex-1 sm:flex-initial h-[42px] rounded-xl px-5 text-sm font-medium bg-blue-900 hover:bg-blue-900 text-white transition-all duration-300 hover:text-white"
                   >
-                    <Link href="#link">
+                    <Link href="/book-demo">
                       <span className="text-nowrap">Book a Demo</span>
                     </Link>
                   </Button>

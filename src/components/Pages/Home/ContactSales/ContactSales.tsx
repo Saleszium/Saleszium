@@ -18,7 +18,7 @@ export default function ContactSales() {
             size="lg"
             className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium bg-blue-900 hover:bg-blue-900 text-white transition-all duration-300  hover:text-white"
           >
-            <Link href="#link">
+            <Link href="/book-demo">
               <span className="text-nowrap">Book a Demo</span>
             </Link>
           </Button>

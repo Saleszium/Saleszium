@@ -1,10 +1,12 @@
+"use client";
+
 import { Mail, MapPin, Phone, Twitter, Linkedin } from "lucide-react";
 import Link from "next/link";
 import BackgroundBlurWrapper from "../BackgroundBlurWrapper/BackgroundBlurWrapper";
 
 const data = {
-  linkedinLink: "https://linkedin.com/company/mvpblocks",
-  twitterLink: "https://twitter.com/mvpblocks",
+  linkedinLink: "https://linkedin.com/company/rhinontech",
+  twitterLink: "https://twitter.com/rhinontech",
   services: {
     webdev: "/web-development",
     webdesign: "/web-design",
@@ -18,9 +20,9 @@ const data = {
     careers: "/careers",
   },
   contact: {
-    email: "hello@mvpblocks.com",
-    phone: "+91 8637373116",
-    address: "Kolkata, West Bengal, India",
+    email: "support@rhinontech.com",
+    phone: "+91 8249291789",
+    address: "Hyderabad, Telangana, India",
   },
   company: {
     name: "Rhinon Tech",
@@ -43,7 +45,7 @@ const aboutLinks = [
 ];
 
 const serviceLinks = [
-  { text: "Feature", href: "/feature" },
+  // { text: "Feature", href: "/feature" },
   { text: "Pricing", href: "/pricing" },
 ];
 
@@ -102,13 +104,13 @@ export default function Footer() {
                 <ul className="mt-8 flex justify-center gap-6 sm:justify-start md:gap-8">
                   {socialLinks.map(({ icon: Icon, label, href }) => (
                     <li key={label}>
-                      <Link
-                        href={href}
+                      <a
+                        onClick={() => window.open(href, "_blank")}
                         className="text-primary hover:text-primary/80 transition-all duration-300 hover:scale-110 inline-block"
                       >
                         <span className="sr-only">{label}</span>
                         <Icon className="size-6" />
-                      </Link>
+                      </a>
                     </li>
                   ))}
                 </ul>
@@ -117,9 +119,7 @@ export default function Footer() {
               {/* Product, Legal & Support, Contact Us */}
               <div className="lg:col-span-4 flex flex-col sm:flex-row sm:justify-end sm:gap-12 lg:gap-16">
                 <div className="text-center sm:text-left">
-                  <p className="text-lg font-semibold text-white">
-                    Product
-                  </p>
+                  <p className="text-lg font-semibold text-white">Product</p>
                   <ul className="mt-8 space-y-4 text-sm">
                     {serviceLinks.map(({ text, href }) => (
                       <li key={text}>
@@ -153,9 +153,7 @@ export default function Footer() {
                 </div>
 
                 <div className="text-center sm:text-left mt-8 sm:mt-0">
-                  <p className="text-lg font-semibold text-white">
-                    Contact Us
-                  </p>
+                  <p className="text-lg font-semibold text-white">Contact Us</p>
                   <ul className="mt-8 space-y-4 text-sm">
                     {contactInfo.map(({ icon: Icon, text, isAddress }) => (
                       <li key={text}>

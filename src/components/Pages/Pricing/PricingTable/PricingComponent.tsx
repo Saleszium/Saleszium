@@ -1,8 +1,8 @@
-"use client"
+"use client";
 
-import { useState } from "react"
-import { cn } from "@/lib/utils"
-import { Shield, Users, Rocket } from "lucide-react"
+import { useState } from "react";
+import { cn } from "@/lib/utils";
+import { Shield, Users, Rocket } from "lucide-react";
 import {
   type FeatureItem,
   PricingTable,
@@ -12,27 +12,32 @@ import {
   PricingTableRow,
   PricingTableCell,
   PricingTablePlan,
-} from "./PricingTable"
+} from "./PricingTable";
 
-import { Button } from "@/components/ui/button"
+import { Button } from "@/components/ui/button";
 
 export default function PricingComponent() {
-  const [isYearly, setIsYearly] = useState(true)
+  const [isYearly, setIsYearly] = useState(true);
 
   return (
     <div className="relative min-h-screen overflow-hidden px-4 py-20">
       <div
         className={cn(
           "absolute inset-0 z-[-10] size-full max-h-102 opacity-50",
-          "[mask-image:radial-gradient(ellipse_at_center,var(--background),transparent)]",
+          "[mask-image:radial-gradient(ellipse_at_center,var(--background),transparent)]"
         )}
         style={{
-          backgroundImage: "radial-gradient(var(--foreground) 1px, transparent 1px)",
+          backgroundImage:
+            "radial-gradient(var(--foreground) 1px, transparent 1px)",
           backgroundSize: "32px 32px",
         }}
       />
       <div className="relative mx-auto flex max-w-4xl flex-col items-center text-center">
-        <h2 className={cn("text-3xl leading-tight font-bold text-balance sm:text-5xl")}>
+        <h2
+          className={cn(
+            "text-3xl leading-tight font-bold text-balance sm:text-5xl"
+          )}
+        >
           {"Choose a  "}
           <i className="bg-gradient-to-r from-blue-500 via-blue-400 to-blue-400 bg-clip-text font-serif font-extrabold text-transparent ">
             {"plan that grows "}
@@ -52,7 +57,9 @@ export default function PricingComponent() {
             onClick={() => setIsYearly(true)}
             className={cn(
               "px-6 py-2 rounded-full font-medium transition-all",
-              isYearly ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
+              isYearly
+                ? "bg-background text-foreground shadow-sm"
+                : "text-muted-foreground hover:text-foreground"
             )}
           >
             Yearly
@@ -61,7 +68,9 @@ export default function PricingComponent() {
             onClick={() => setIsYearly(false)}
             className={cn(
               "px-6 py-2 rounded-full font-medium transition-all",
-              !isYearly ? "bg-background text-foreground shadow-sm" : "text-muted-foreground hover:text-foreground",
+              !isYearly
+                ? "bg-background text-foreground shadow-sm"
+                : "text-muted-foreground hover:text-foreground"
             )}
           >
             Monthly
@@ -70,7 +79,7 @@ export default function PricingComponent() {
       </div>
       <Default isYearly={isYearly} />
     </div>
-  )
+  );
 }
 
 function Default({ isYearly }: { isYearly: boolean }) {
@@ -89,8 +98,18 @@ function Default({ isYearly }: { isYearly: boolean }) {
               icon={Shield}
               isYearly={isYearly}
             >
-              <Button variant="outline" className="w-full rounded-lg bg-transparent" size="lg">
-                Get Started
+              <Button
+                variant="outline"
+                className="w-full rounded-lg cursor-pointer bg-transparent"
+                size="lg"
+                onClick={() =>
+                  window.open(
+                    "https://app.rhinontech.com/auth/signup",
+                    "_blank"
+                  )
+                }
+              >
+                Start free trial
               </Button>
             </PricingTablePlan>
           </th>
@@ -106,10 +125,16 @@ function Default({ isYearly }: { isYearly: boolean }) {
               className="after:pointer-events-none after:absolute after:-inset-0.5 after:rounded-[inherit] after:bg-gradient-to-b after:from-blue-500/15 after:to-transparent after:blur-[2px]"
             >
               <Button
-                className="w-full rounded-lg border-blue-700/60 bg-blue-600/80 text-white hover:bg-blue-600"
+                className="w-full rounded-lg cursor-pointer border-blue-700/60 bg-blue-600/80 text-white hover:bg-blue-600"
                 size="lg"
+                onClick={() =>
+                  window.open(
+                    "https://app.rhinontech.com/auth/signup",
+                    "_blank"
+                  )
+                }
               >
-                Get Started
+                Start free trial
               </Button>
             </PricingTablePlan>
           </th>
@@ -123,8 +148,18 @@ function Default({ isYearly }: { isYearly: boolean }) {
               icon={Rocket}
               isYearly={isYearly}
             >
-              <Button variant="outline" className="w-full rounded-lg bg-transparent" size="lg">
-                Get Started
+              <Button
+                variant="outline"
+                className="w-full rounded-lg bg-transparent cursor-pointer"
+                size="lg"
+                onClick={() =>
+                  window.open(
+                    "https://app.rhinontech.com/auth/signup",
+                    "_blank"
+                  )
+                }
+              >
+                Start free trial
               </Button>
             </PricingTablePlan>
           </th>
@@ -142,7 +177,7 @@ function Default({ isYearly }: { isYearly: boolean }) {
         ))}
       </PricingTableBody>
     </PricingTable>
-  )
+  );
 }
 
 export const FEATURES: FeatureItem[] = [
@@ -194,4 +229,4 @@ export const FEATURES: FeatureItem[] = [
     label: "Workflow Automation",
     values: ["Coming Soon", "Coming Soon", "Coming Soon"],
   },
-]
+];
