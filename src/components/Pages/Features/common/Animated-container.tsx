@@ -1,7 +1,7 @@
 "use client";
 import { motion, useReducedMotion } from "framer-motion";
-import { FeatureCard } from "../FeatureCards/FeatureCard";
 import { Users, Megaphone, TrendingUp } from "lucide-react";
+import { FeatureCard } from "./Featurecard/Featurecard";
 
 const features = [
   {

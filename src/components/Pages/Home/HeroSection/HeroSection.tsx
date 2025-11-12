@@ -184,7 +184,7 @@ export function HeroSection() {
                 <div className="relative">
                   <img
                     className="aspect-15/8 relative hidden rounded-md dark:block"
-                    src="/assets/rhinon-dashboard.png"
+                    src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Screenshot%202025-11-13%20at%2000.12.20.png"
                     alt="app screen"
                     width="2700"
                     height="1440"

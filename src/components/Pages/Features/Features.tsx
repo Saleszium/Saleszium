@@ -92,7 +92,7 @@ export default function Features() {
       description:
         "Break language barriers with our advanced multilingual support system. Rhinon AI automatically detects and responds in your customer’s language, ensuring personalized and inclusive communication worldwide.",
       image:
-        "https://rhinontech.s3.ap-south-1.amazonaws.com/features/multilingual.webp",
+        "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/3.png",
     },
     {
       number: "(02)",
@@ -100,7 +100,7 @@ export default function Features() {
       description:
         "Our AI understands tone, context, and intent — crafting replies that feel natural, empathetic, and human. From FAQs to complex queries, it adapts dynamically for meaningful conversations.",
       image:
-        "https://rhinontech.s3.ap-south-1.amazonaws.com/features/humanlike.webp",
+        "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/2.png",
     },
     {
       number: "(03)",
@@ -108,7 +108,7 @@ export default function Features() {
       description:
         "Design custom logic for automated replies, ticket creation, or lead routing — without writing a single line of code. Rhinon’s workflow builder gives you full control over how your bot engages customers.",
       image:
-        "https://rhinontech.s3.ap-south-1.amazonaws.com/features/workflows.webp",
+        "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/1.png",
     },
     {
       number: "(04)",
@@ -116,7 +116,7 @@ export default function Features() {
       description:
         "Integrate effortlessly with your CRM, WhatsApp, or email ticketing system. Rhinon AI ensures smooth communication between your platforms, agents, and automation pipelines.",
       image:
-        "https://rhinontech.s3.ap-south-1.amazonaws.com/features/integrations.webp",
+        "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/4.png",
     },
     {
       number: "(05)",
@@ -124,7 +124,7 @@ export default function Features() {
       description:
         "Go beyond chat — deploy voice-based bots and WhatsApp automation that work hand-in-hand with your Rhinon dashboard for real-time engagement and tracking.",
       image:
-        "https://rhinontech.s3.ap-south-1.amazonaws.com/features/voice-whatsapp.webp",
+        "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/5.png",
     },
   ];
 

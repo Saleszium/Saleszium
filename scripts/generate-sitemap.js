@@ -4,7 +4,9 @@ const baseUrl = "https://rhinon.tech";
 
 const staticPaths = [
   "/",
+  "/features",
   "/pricing",
+  "/book-demo",
 ];
 
 const sitemap = `<?xml version="1.0" encoding="UTF-8"?>

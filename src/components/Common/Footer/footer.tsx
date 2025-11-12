@@ -45,7 +45,7 @@ const aboutLinks = [
 ];
 
 const serviceLinks = [
-  { text: "Feature", href: "/feature" },
+  { text: "Features", href: "/features" },
   { text: "Pricing", href: "/pricing" },
 ];
 
@@ -53,7 +53,7 @@ const policyLinks = [
   { text: "Terms & Conditions", href: "/terms-and-conditions" },
   { text: "Refund Policy", href: "/refund-policy" },
   { text: "Return Policy", href: "/return-policy" },
-  { text: "Contact Sales", href: "/contact-sales" },
+  { text: "Contact Sales", href: "/book-demo" },
 ];
 
 const contactInfo = [
