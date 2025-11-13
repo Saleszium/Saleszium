@@ -9,6 +9,7 @@ import Image from "next/image";
 const menuItems = [
   { name: "Home", href: "/" },
   { name: "Features", href: "/features" },
+  { name: "About", href: "/about" },
   { name: "Pricing", href: "/pricing" },
 ];
 

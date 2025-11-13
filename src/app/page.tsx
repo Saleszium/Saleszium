@@ -43,7 +43,7 @@ export const metadata = {
     publishedTime: "2025-05-06T20:45:15+05:30",
     images: [
       {
-        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUJ3VUEKBOHUJYGFF%2F20251104%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251104T012437Z&X-Amz-Expires=3600&X-Amz-Signature=9e78b5b3dac4c794a740973351899ecf6d3c6d09092ddbaa93c42daf1095a267&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject",
+        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
         alt: "Rhinon – AI Chatbot & Growth Automation Platform",
@@ -55,7 +55,7 @@ export const metadata = {
     title: "Rhinon – AI Chatbot for Customer Support & Business Growth",
     description:
       "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
-    images: ["https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=AKIAUJ3VUEKBOHUJYGFF%2F20251104%2Fap-south-1%2Fs3%2Faws4_request&X-Amz-Date=20251104T012437Z&X-Amz-Expires=3600&X-Amz-Signature=9e78b5b3dac4c794a740973351899ecf6d3c6d09092ddbaa93c42daf1095a267&X-Amz-SignedHeaders=host&x-amz-checksum-mode=ENABLED&x-id=GetObject"],
+    images: ["https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"],
   },
   socialLinks: {
     linkedin: "https://www.linkedin.com/company/rhinontech/posts/?feedView=all",

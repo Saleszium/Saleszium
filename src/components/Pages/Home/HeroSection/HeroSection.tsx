@@ -3,7 +3,7 @@ import React from "react";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { AnimatedGroup } from "@/components/ui/animated-group";
-import ShimmerBadge from "../common/ShimmerBadge";
+import ShimmerBadge from "../../../Common/ShimmerBadge/ShimmerBadge";
 
 const transitionVariants = {
   item: {
