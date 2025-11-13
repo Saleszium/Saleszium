@@ -5,6 +5,7 @@ const baseUrl = "https://rhinon.tech";
 const staticPaths = [
   "/",
   "/features",
+  "/about",
   "/pricing",
   "/book-demo",
 ];
