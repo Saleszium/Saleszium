@@ -4,7 +4,7 @@ import Rhinontech from "@rhinon/botsdk";
 export default function Chatbot() {
   useEffect(() => {
     Rhinontech({
-      app_id: "J0PRRG",
+      app_id: "5V0AEM",
     });
   }, []);
 
