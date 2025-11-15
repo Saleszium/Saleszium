@@ -15,7 +15,7 @@
     "@radix-ui/react-tabs": "^1.1.13",
     "@react-three/drei": "^10.7.6",
     "@react-three/fiber": "^9.4.0",
-    "@rhinon/botsdk": "^0.5.0",
+    "@rhinon/botsdk": "^0.5.1",
     "@splinetool/react-spline": "^4.1.0",
     "@splinetool/runtime": "^1.10.77",
     "class-variance-authority": "^0.7.1",
