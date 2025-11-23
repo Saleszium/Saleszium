@@ -33,7 +33,7 @@ export default function PricingComponent() {
         }}
       />
       <div className="relative mx-auto flex max-w-4xl flex-col items-center text-center">
-        <h2
+        <h1
           className={cn(
             "text-3xl leading-tight font-bold text-balance sm:text-5xl"
           )}
@@ -47,7 +47,7 @@ export default function PricingComponent() {
           <i className="bg-gradient-to-r from-blue-500 via-blue-400 to-blue-400 bg-clip-text font-serif font-extrabold text-transparent">
             {"your business"}
           </i>
-        </h2>
+        </h1>
         <p className="text-muted-foreground mt-4 max-w-2xl text-pretty">
           Deploy Consistent Designs Faster With Figr's AI solutions.
         </p>

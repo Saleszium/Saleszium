@@ -6,8 +6,6 @@ import Footer from "@/components/Common/Footer/footer";
 import ChatbotWrapper from "@/components/Common/Chatbot/ChatbotWrapper";
 import Script from "next/script";
 
-
-
 const geistSans = Geist({
   variable: "--font-geist-sans",
   subsets: ["latin"],
