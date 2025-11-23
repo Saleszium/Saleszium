@@ -147,7 +147,7 @@ const Booking: React.FC = () => {
         <div className="absolute left-[20%] md:left-[30%] top-96 md:top-60">
           <img
             src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
-            alt="header-glass"
+            alt="Decorative spinning geometric shape"
             loading="lazy"
             className="w-24 h-24 animate-spin-slow"
           />
@@ -156,7 +156,7 @@ const Booking: React.FC = () => {
         <div className="absolute right-[35%] md:right-[20%] top-230 md:top-150">
           <img
             src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%2819%29.png"
-            alt="header-glass"
+            alt="Decorative geometric element"
             loading="lazy"
             className="w-36"
           />
@@ -210,7 +210,7 @@ const Booking: React.FC = () => {
       <div className="absolute left-[20%] md:left-[30%] top-96 md:top-60">
         <img
           src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
-          alt="header-glass"
+          alt="Decorative spinning geometric shape"
           loading="lazy"
           className="w-24 h-24 animate-spin-slow"
         />
@@ -219,16 +219,16 @@ const Booking: React.FC = () => {
       <div className="absolute right-[35%] md:right-[20%] top-230 md:top-150">
         <img
           src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%2819%29.png"
-          alt="header-glass"
+          alt="Decorative geometric element"
           loading="lazy"
           className="w-36"
         />
       </div>
 
       <div className="max-w-6xl mx-auto p-8 relative z-10 mt-20">
-        <h1 className="text-5xl font-bold text-center mb-4 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
+        <h2 className="text-5xl font-bold text-center mb-4 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
           See Rhinon in action
-        </h1>
+        </h2>
         <p className="text-center text-gray-400 mb-12 text-lg">
           Reserve a time slot below, then complete the form to tell us a bit
           more about yourself. We look forward to showing how Rhinon can help

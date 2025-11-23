@@ -4,7 +4,7 @@ import React from "react";
 export const metadata = {
   title: "About Rhinon Tech – Innovating AI Chatbots & Customer Automation",
   description:
-    "Learn about Rhinon Tech — the AI innovation company transforming how businesses connect with customers. Discover our mission, vision, and technology powering smarter conversations and growth.",
+    "Learn about Rhinon Tech — transforming customer connections with AI. Discover our mission and technology powering smarter conversations.",
   keywords: [
     "About Rhinon Tech",
     "AI Chatbot Company",
@@ -56,7 +56,23 @@ export const metadata = {
 };
 
 const page = () => {
-  return <About />;
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@type": "AboutPage",
+    "name": "About Rhinon Tech",
+    "description": "Learn about Rhinon Tech — transforming customer connections with AI",
+    "url": "https://rhinon.tech/about"
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      />
+      <About />
+    </>
+  );
 };
 
 export default page;

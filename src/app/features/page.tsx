@@ -4,7 +4,7 @@ import React from "react";
 export const metadata = {
   title: "Rhinon Features – AI Chatbot, CRM, and Customer Growth Tools",
   description:
-    "Explore Rhinon’s powerful features – from AI-driven chat automation to CRM integration and smart customer support. Everything your business needs to scale engagement and growth in one platform.",
+    "Discover Rhinon's AI chatbot features: automated chat, CRM integration, and smart support tools to scale your business engagement.",
   keywords: [
     "AI Chatbot Features",
     "Rhinon Features",
@@ -56,7 +56,29 @@ export const metadata = {
 };
 
 const page = () => {
-  return <Features />;
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Rhinon AI Chatbot",
+    "applicationCategory": "BusinessApplication",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "description": "AI chatbot platform with CRM integration and customer support automation",
+    "operatingSystem": "Web-based"
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      />
+      <Features />
+    </>
+  );
 };
 
 export default page;

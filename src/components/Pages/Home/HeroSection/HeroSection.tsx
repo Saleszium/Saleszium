@@ -76,7 +76,7 @@ export function HeroSection() {
             <div className="absolute right-[10%] top-10 md:top-5">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%283%29.png"
-                alt="header-glass"
+                alt="Animated decorative element"
                 loading="lazy"
                 className="w-28 md:w-72 md:h-72 animate-spin-slow"
               />
@@ -161,7 +161,7 @@ export function HeroSection() {
             <div className="absolute left-[10%] top-[550px] md:top-[480px] -z-10">
               <img
                 src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Untitled%20design%20%282%29.png"
-                alt="header-glass"
+                alt="Decorative background element"
                 loading="lazy"
                 className="w-28 md:w-96 md:h-96"
               />
@@ -185,7 +185,7 @@ export function HeroSection() {
                   <img
                     className="aspect-15/8 relative hidden rounded-md dark:block"
                     src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Screenshot%202025-11-13%20at%2000.12.20.png"
-                    alt="app screen"
+                    alt="Rhinon AI chatbot dashboard interface showing CRM and customer support features"
                     width="2700"
                     height="1440"
                   />

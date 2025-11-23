@@ -93,7 +93,7 @@ export default function Footer() {
                 <div className="text-primary flex justify-center gap-2 sm:justify-start">
                   <img
                     src={data.company.logo || "/placeholder.svg"}
-                    alt="logo"
+                    alt="Rhinon Tech logo - AI chatbot and customer growth platform"
                     className="h-[40px] w-auto transition-transform duration-300 hover:scale-110"
                   />
                 </div>

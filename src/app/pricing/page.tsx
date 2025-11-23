@@ -4,7 +4,7 @@ import React from "react";
 export const metadata = {
   title: "Rhinon Pricing: Affordable AI Chatbot & Customer Growth Plans",
   description:
-    "Explore Rhinon's flexible pricing plans for AI-powered chat, CRM, and customer support automation. Choose the plan that fits your business needs and scale with smart AI tools.",
+    "Explore Rhinon's AI chatbot pricing plans. Choose the right plan for chat, CRM, and support automation to scale your business.",
   keywords: [
     "AI Chatbot Pricing",
     "Chatbot Subscription Plans",

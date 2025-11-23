@@ -569,23 +569,23 @@ export default function Features() {
             >
               <div className="w-1/2 h-full flex flex-col justify-between">
                 <div className="flex flex-col gap-[2.5vh]">
-                  <h1 className="text-6xl md:text-7xl font-bold text-white whitespace-pre-line">
+                  <h2 className="text-6xl md:text-7xl font-bold text-white whitespace-pre-line">
                     {service.title}
-                  </h1>
+                  </h2>
                   <p className="text-gray-400 text-lg indent-[4vw]">
                     {service.description}
                   </p>
                 </div>
-                <h1 className="text-6xl md:text-7xl font-bold text-white">
+                <h2 className="text-6xl md:text-7xl font-bold text-white">
                   {service.number}
-                </h1>
+                </h2>
               </div>
               <div className="w-1/2 h-full flex flex-col justify-end">
                 <div className="w-full h-[35vh] rounded-lg overflow-hidden">
                   <img
                     src={service.image}
                     className="w-full h-full object-cover"
-                    alt=""
+                    alt={`${service.title} - Rhinon AI feature demonstration`}
                   />
                 </div>
               </div>

@@ -65,5 +65,26 @@ export const metadata = {
 };
 
 export default function Page() {
-  return <HomePage />;
+  const schemaData = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Rhinon Tech",
+    "url": "https://rhinon.tech",
+    "description": "AI Chatbot & All-in-One Customer Growth Platform",
+    "potentialAction": {
+      "@type": "SearchAction",
+      "target": "https://rhinon.tech/search?q={search_term_string}",
+      "query-input": "required name=search_term_string"
+    }
+  };
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
+      />
+      <HomePage />
+    </>
+  );
 }

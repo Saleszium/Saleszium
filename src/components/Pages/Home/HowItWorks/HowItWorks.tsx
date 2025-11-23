@@ -138,11 +138,10 @@ export default function HowItWorks() {
                 className="min-h-[500px] flex items-center"
               >
                 <div
-                  className={`w-full transition-all duration-500 ${
-                    activeIndex === index
+                  className={`w-full transition-all duration-500 ${activeIndex === index
                       ? "opacity-100"
                       : "lg:opacity-40 opacity-100"
-                  }`}
+                    }`}
                 >
                   <div className="flex flex-col gap-5">
                     <div className="flex items-center gap-3">
@@ -189,15 +188,14 @@ export default function HowItWorks() {
                 {features.map((feature, index) => (
                   <div
                     key={feature.id}
-                    className={`absolute inset-0 transition-all duration-700 ease-out ${
-                      activeIndex === index
+                    className={`absolute inset-0 transition-all duration-700 ease-out ${activeIndex === index
                         ? "opacity-100 scale-100"
                         : "opacity-0 scale-105"
-                    }`}
+                      }`}
                   >
                     <img
                       src={feature.imageSrc}
-                      alt={feature.title}
+                      alt={`${feature.title} - ${feature.subtitle}`}
                       className="w-full h-full object-cover"
                     />
                   </div>
@@ -210,11 +208,10 @@ export default function HowItWorks() {
                   {features.map((_, index) => (
                     <div
                       key={index}
-                      className={`h-1.5 rounded-full transition-all duration-500 ${
-                        index === activeIndex
+                      className={`h-1.5 rounded-full transition-all duration-500 ${index === activeIndex
                           ? "w-10 bg-gradient-to-r from-blue-500 to-purple-600"
                           : "w-4 bg-white/20"
-                      }`}
+                        }`}
                     />
                   ))}
                 </div>

@@ -176,7 +176,7 @@ export default function Testimonials() {
                   </div>
 
                   <img
-                    alt={name}
+                    alt={`${name} - ${role} at ${company}`}
                     src={image}
                     loading="lazy"
                     className="size-9 rounded-full ring-1 ring-white/15"
