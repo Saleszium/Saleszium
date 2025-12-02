@@ -20,7 +20,7 @@ export function BookingSummary({
       <div className="flex flex-col items-start gap-3 mb-6">
         <Image
           src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark.png"
-          alt=""
+          alt="Rhinon Tech logo"
           width={40}
           height={40}
         />
