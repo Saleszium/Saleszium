@@ -10,6 +10,7 @@ const menuItems = [
   { name: "Home", href: "/" },
   { name: "Features", href: "/features" },
   { name: "About", href: "/about" },
+  // { name: "Blogs", href: "/blogs" },
   { name: "Pricing", href: "/pricing" },
 ];
 
@@ -88,7 +89,7 @@ export const HeroHeader = () => {
               className={cn(
                 "lg:flex hidden w-fit items-center justify-end gap-4 rounded-3xl border-transparent p-0 shadow-none",
                 menuState &&
-                  "absolute top-[100%] left-0 w-full flex flex-col space-y-4 bg-background border p-6 rounded-2xl shadow-2xl lg:hidden"
+                "absolute top-[100%] left-0 w-full flex flex-col space-y-4 bg-background border p-6 rounded-2xl shadow-2xl lg:hidden"
               )}
             >
               {/* Mobile Links */}
