@@ -37,7 +37,7 @@ export const metadata = {
     publishedTime: "2025-05-06T20:45:15+05:30",
     images: [
       {
-        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+        url: "/assets/Saleszium_Logo.png",
         width: 1200,
         height: 630,
         alt: "Saleszium Refund Policy",
@@ -50,7 +50,7 @@ export const metadata = {
     description:
       "Learn about Saleszium’s refund policy, eligibility terms, and refund process for AI chatbot subscriptions.",
     images: [
-      "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+      "/assets/Saleszium_Logo.png",
     ],
   },
   socialLinks: {
@@ -75,7 +75,7 @@ export default function RefundPolicy() {
       "name": "Saleszium",
       "logo": {
         "@type": "ImageObject",
-        "url": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"
+        "url": "/assets/Saleszium_Logo.png"
       }
     }
   };

@@ -32,7 +32,7 @@ export const metadata = {
     siteName: "Saleszium",
     images: [
       {
-        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+        url: "/assets/Saleszium_Logo.png",
         width: 1200,
         height: 630,
         alt: "About Saleszium – AI Chatbot Innovation Company",
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Get to know Saleszium — the team and technology shaping the future of customer experience through AI automation and smart conversation tools.",
     images: [
-      "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+      "/assets/Saleszium_Logo.png",
     ],
   },
   socialLinks: {

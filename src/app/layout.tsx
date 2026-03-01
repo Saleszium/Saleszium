@@ -41,7 +41,7 @@ export default function RootLayout({
               "@type": "Organization",
               "name": "Saleszium",
               "url": "https://saleszium.com",
-              "logo": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+              "logo": "/assets/Saleszium_Logo.png",
               "description": "AI-powered chatbot and customer growth automation platform",
               "sameAs": [
                 "https://www.linkedin.com/company/rhinontech/posts/?feedView=all",

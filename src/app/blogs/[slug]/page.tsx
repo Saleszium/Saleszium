@@ -96,7 +96,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
             name: "Saleszium",
             logo: {
                 "@type": "ImageObject",
-                url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+                url: "/assets/Saleszium_Logo.png",
             },
         },
         mainEntityOfPage: {

@@ -43,7 +43,7 @@ export const metadata = {
     publishedTime: "2025-05-06T20:45:15+05:30",
     images: [
       {
-        url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
+        url: "/assets/Saleszium_Logo.png",
         width: 1200,
         height: 630,
         alt: "Saleszium – AI Chatbot & Growth Automation Platform",
@@ -55,7 +55,7 @@ export const metadata = {
     title: "Saleszium – AI Chatbot for Customer Support & Business Growth",
     description:
       "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
-    images: ["https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"],
+    images: ["/assets/Saleszium_Logo.png"],
   },
   socialLinks: {
     linkedin: "https://www.linkedin.com/company/rhinontech/posts/?feedView=all",
