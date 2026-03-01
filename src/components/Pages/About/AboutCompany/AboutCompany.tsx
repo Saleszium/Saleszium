@@ -10,7 +10,7 @@ const AboutCompany = () => {
       </div>
       <div className="text-base flex flex-col gap-5">
         <p>
-          At Rhinon Tech, we’re reimagining how businesses communicate. <br />
+          At Saleszium, we’re reimagining how businesses communicate. <br />
           We believe that every conversation — from the first hello to the final
           handshake — should feel effortless and meaningful.
         </p>
@@ -28,7 +28,7 @@ const AboutCompany = () => {
           customer engagement.
         </p>
         <p>
-          Today, Rhinon Tech stands as a partner for teams who want to move
+          Today, Saleszium stands as a partner for teams who want to move
           fast, serve better, and grow smarter — redefining how companies build
           relationships in the AI era.
         </p>

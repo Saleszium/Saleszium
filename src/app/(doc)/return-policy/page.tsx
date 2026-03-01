@@ -1,16 +1,16 @@
 export const metadata = {
-  title: "Return Policy – Rhinon AI Chat & Customer Growth Platform",
+  title: "Return Policy – Saleszium AI Chat & Customer Growth Platform",
   description:
-    "Read Rhinon’s Return Policy to understand how returns, cancellations, and subscription adjustments work for our AI-powered customer chat, CRM, and automation tools.",
+    "Read Saleszium's Return Policy to understand how returns, cancellations, and subscription adjustments work for our AI-powered customer chat, CRM, and automation tools.",
   keywords: [
-    "Rhinon return policy",
+    "Saleszium return policy",
     "AI chatbot return policy",
-    "Rhinon subscription returns",
-    "Rhinon AI chat platform policy",
-    "Rhinon CRM return",
+    "Saleszium subscription returns",
+    "Saleszium AI chat platform policy",
+    "Saleszium CRM return",
     "AI customer support policy",
-    "Rhinon SaaS returns",
-    "Rhinon AI billing and return terms",
+    "Saleszium SaaS returns",
+    "Saleszium AI billing and return terms",
   ],
   robots:
     "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
@@ -20,25 +20,25 @@ export const metadata = {
   openGraph: {
     locale: "en_GB",
     type: "article",
-    title: "Return Policy – Rhinon AI Chat Platform",
+    title: "Return Policy – Saleszium AI Chat Platform",
     description:
-      "Learn about Rhinon’s return and cancellation policy for AI chatbot and CRM automation subscriptions.",
+      "Learn about Saleszium's return and cancellation policy for AI chatbot and CRM automation subscriptions.",
     url: "https://rhinontech.com/return-policy",
-    siteName: "Rhinon",
+    siteName: "Saleszium",
     images: [
       {
         url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
-        alt: "Rhinon Return Policy Page",
+        alt: "Saleszium Return Policy Page",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rhinon Return Policy | AI Chat & CRM Platform",
+    title: "Saleszium Return Policy | AI Chat & CRM Platform",
     description:
-      "Understand Rhinon’s return and cancellation guidelines for AI chat, CRM, and automation solutions.",
+      "Understand Saleszium's return and cancellation guidelines for AI chat, CRM, and automation solutions.",
   },
 };
 
@@ -46,15 +46,15 @@ export default function ReturnPolicy() {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Return Policy - Rhinon Tech",
-    "description": "Read Rhinon's Return Policy for AI chatbot and automation subscriptions",
+    "headline": "Return Policy - Saleszium",
+    "description": "Read Saleszium's Return Policy for AI chatbot and automation subscriptions",
     "author": {
       "@type": "Organization",
-      "name": "Rhinon Tech"
+      "name": "Saleszium"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Rhinon Tech",
+      "name": "Saleszium",
       "logo": {
         "@type": "ImageObject",
         "url": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"
@@ -74,7 +74,7 @@ export default function ReturnPolicy() {
           <h1 className="text-4xl font-bold text-white mb-4">Return Policy</h1>
 
           <p className="text-gray-300 mb-8">
-            At <span className="font-semibold text-white">Rhinon Tech</span>, we
+            At <span className="font-semibold text-white">Saleszium</span>, we
             prioritize customer satisfaction and provide the following return
             guidelines to ensure a fair resolution for service issues:
           </p>

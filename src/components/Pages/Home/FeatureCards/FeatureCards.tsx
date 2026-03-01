@@ -31,7 +31,7 @@ export default function Features() {
           Built for teams driving customer growth
         </h2>
         <p className="text-muted-foreground text-base md:text-lg tracking-wide">
-          Rhinon brings teams together on one platform — so every conversation
+          Saleszium brings teams together on one platform — so every conversation
           turns into a conversion
         </p>
       </AnimatedContainer>

@@ -3,7 +3,7 @@ import BlogsPage from "@/components/Pages/Blogs/BlogsPage";
 import React from "react";
 
 export const metadata = {
-    title: "Rhinon Tech Blog – AI Chatbot Insights, Tips & Industry News",
+    title: "Saleszium Blog – AI Chatbot Insights, Tips & Industry News",
     description:
         "Explore expert insights on AI chatbots, customer support automation, and conversational AI. Learn best practices, trends, and strategies to transform your customer experience.",
     keywords: [
@@ -14,7 +14,7 @@ export const metadata = {
         "AI Technology News",
         "Customer Experience Blog",
         "Automation Strategies",
-        "Rhinon Tech Blog",
+        "Saleszium Blog",
         "AI Support Trends",
         "Chatbot Integration Guide",
         "Multilingual Chatbot",
@@ -25,30 +25,30 @@ export const metadata = {
     robots:
         "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
     alternates: {
-        canonical: "https://rhinon.tech/blogs",
+        canonical: "https://saleszium.com/blogs",
     },
     openGraph: {
         locale: "en_GB",
         type: "website",
-        title: "Rhinon Tech Blog – AI Chatbot Insights & Customer Support Tips",
+        title: "Saleszium Blog – AI Chatbot Insights & Customer Support Tips",
         description:
             "Discover expert insights on AI chatbots, automation strategies, and customer support best practices. Stay ahead with the latest trends in conversational AI.",
-        url: "https://rhinon.tech/blogs",
-        siteName: "Rhinon Tech",
+        url: "https://saleszium.com/blogs",
+        siteName: "Saleszium",
         images: [
             {
                 url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
                 width: 1200,
                 height: 630,
-                alt: "Rhinon Tech Blog – AI Chatbot and Customer Support Insights",
+                alt: "Saleszium Blog – AI Chatbot and Customer Support Insights",
             },
         ],
     },
     twitter: {
         card: "summary_large_image",
-        title: "Rhinon Tech Blog – AI Chatbot Insights & Industry Trends",
+        title: "Saleszium Blog – AI Chatbot Insights & Industry Trends",
         description:
-            "Expert insights on AI chatbots, customer support automation, and conversational AI best practices from the Rhinon Tech team.",
+            "Expert insights on AI chatbots, customer support automation, and conversational AI best practices from the Saleszium team.",
         images: [
             "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         ],
@@ -64,12 +64,12 @@ const page = () => {
     const schemaData = {
         "@context": "https://schema.org",
         "@type": "Blog",
-        "name": "Rhinon Tech Blog",
+        "name": "Saleszium Blog",
         "description": "Expert insights on AI chatbots and customer support automation",
-        "url": "https://rhinon.tech/blogs",
+        "url": "https://saleszium.com/blogs",
         "publisher": {
             "@type": "Organization",
-            "name": "Rhinon Tech",
+            "name": "Saleszium",
             "logo": {
                 "@type": "ImageObject",
                 "url": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"

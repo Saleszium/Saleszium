@@ -19,44 +19,44 @@ type FAQSectionProps = {
 
 const DEFAULT_FAQS: FAQ[] = [
   {
-    q: "What is Rhinon?",
-    a: "Rhinon is an AI customer engagement platform that replaces your stack of chat, CRM, and support tools. It helps teams capture leads, automate customer support, and manage sales pipelines — all from one place.",
+    q: "What is Saleszium?",
+    a: "Saleszium is an AI customer engagement platform that replaces your stack of chat, CRM, and support tools. It helps teams capture leads, automate customer support, and manage sales pipelines — all from one place.",
   },
   {
-    q: "How does Rhinon’s AI chatbot work?",
-    a: "Rhinon’s AI chatbot for websites uses your company data (via RAG) to answer customer questions, route leads to the right team, and engage visitors in real time. It supports multilingual, human-like conversations out of the box.",
+    q: "How does Saleszium's AI chatbot work?",
+    a: "Saleszium's AI chatbot for websites uses your company data (via RAG) to answer customer questions, route leads to the right team, and engage visitors in real time. It supports multilingual, human-like conversations out of the box.",
   },
   {
-    q: "Who is Rhinon best suited for?",
-    a: "Rhinon is built for lean SaaS teams, early-stage startups, and online businesses that want to unify support, CRM, and marketing workflows without expensive tool stacks or complex integrations.",
+    q: "Who is Saleszium best suited for?",
+    a: "Saleszium is built for lean SaaS teams, early-stage startups, and online businesses that want to unify support, CRM, and marketing workflows without expensive tool stacks or complex integrations.",
   },
   {
-    q: "Can Rhinon integrate with our existing CRM or email tools?",
-    a: "Yes. Rhinon connects easily with popular CRMs and email systems, so your data and workflows stay in sync. It’s designed to plug into your tech stack with a single script or npm package. Contact sales for custom queries.",
+    q: "Can Saleszium integrate with our existing CRM or email tools?",
+    a: "Yes. Saleszium connects easily with popular CRMs and email systems, so your data and workflows stay in sync. It’s designed to plug into your tech stack with a single script or npm package. Contact sales for custom queries.",
   },
   {
-    q: "How is Rhinon different from other chatbots or support tools?",
-    a: "Most chatbots only answer basic queries. Rhinon goes further — combining AI support, CRM, campaign automation, and SEO analytics into one ecosystem, helping you turn customer interactions into conversions.",
+    q: "How is Saleszium different from other chatbots or support tools?",
+    a: "Most chatbots only answer basic queries. Saleszium goes further — combining AI support, CRM, campaign automation, and SEO analytics into one ecosystem, helping you turn customer interactions into conversions.",
   },
   {
-    q: "Does Rhinon help with lead generation and sales?",
-    a: "Yes. Rhinon includes AI-powered lead capture and qualification, campaign triggers (like behavior or exit intent), and email follow-ups that help your sales and marketing teams convert faster.",
+    q: "Does Saleszium help with lead generation and sales?",
+    a: "Yes. Saleszium includes AI-powered lead capture and qualification, campaign triggers (like behavior or exit intent), and email follow-ups that help your sales and marketing teams convert faster.",
   },
   {
-    q: "Is Rhinon easy to set up?",
-    a: "Absolutely. You can install Rhinon in under 10 minutes using one script. No dev-heavy setup or complex integrations required.",
+    q: "Is Saleszium easy to set up?",
+    a: "Absolutely. You can install Saleszium in under 10 minutes using one script. No dev-heavy setup or complex integrations required.",
   },
   {
     q: "What about data privacy and security?",
-    a: "Rhinon follows strict data protection standards and allows you to control what customer and company data is used in AI training.",
+    a: "Saleszium follows strict data protection standards and allows you to control what customer and company data is used in AI training.",
   },
   {
-    q: "Does Rhinon support multilingual customer interactions?",
-    a: "Yes. Rhinon’s AI engine supports multiple languages, making it ideal for global teams that want to offer localized customer support.",
+    q: "Does Saleszium support multilingual customer interactions?",
+    a: "Yes. Saleszium's AI engine supports multiple languages, making it ideal for global teams that want to offer localized customer support.",
   },
   {
-    q: "What’s next on Rhinon’s roadmap?",
-    a: "We’re building voice-based support, advanced theming, and deeper analytics to make Rhinon the all-in-one layer for customer engagement and growth.",
+    q: "What’s next on Saleszium's roadmap?",
+    a: "We’re building voice-based support, advanced theming, and deeper analytics to make Saleszium the all-in-one layer for customer engagement and growth.",
   },
 ];
 

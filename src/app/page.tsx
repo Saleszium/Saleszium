@@ -2,7 +2,7 @@ import HomePage from "@/components/Pages/Home/HomePage";
 import React from "react";
 
 export const metadata = {
-  title: "Rhinon: AI Chatbot & All-in-One Customer Growth Platform",
+  title: "saleszium: AI Chatbot & All-in-One Customer Growth Platform",
   description:
     "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
   keywords: [
@@ -17,8 +17,8 @@ export const metadata = {
     "AI Sales Assistant",
     "AI Support System",
     "Omnichannel Chatbot",
-    "Rhinon AI Chatbot",
-    "Rhinon Customer Platform",
+    "Saleszium AI Chatbot",
+    "Saleszium Customer Platform",
     "AI Support Automation",
     "AI Helpdesk Software",
     "Smart Campaign Triggers",
@@ -30,29 +30,29 @@ export const metadata = {
   robots:
     "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   alternates: {
-    canonical: "https://rhinon.tech",
+    canonical: "https://saleszium.com",
   },
   openGraph: {
     locale: "en_GB",
     type: "website",
-    title: "Rhinon – AI Chatbot & Customer Growth Automation Platform",
+    title: "Saleszium – AI Chatbot & Customer Growth Automation Platform",
     description:
       "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
-    url: "https://rhinon.tech",
-    siteName: "Rhinon Tech",
+    url: "https://saleszium.com",
+    siteName: "Saleszium",
     publishedTime: "2025-05-06T20:45:15+05:30",
     images: [
       {
         url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
-        alt: "Rhinon – AI Chatbot & Growth Automation Platform",
+        alt: "Saleszium – AI Chatbot & Growth Automation Platform",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rhinon – AI Chatbot for Customer Support & Business Growth",
+    title: "Saleszium – AI Chatbot for Customer Support & Business Growth",
     description:
       "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
     images: ["https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"],
@@ -68,12 +68,12 @@ export default function Page() {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "WebSite",
-    "name": "Rhinon Tech",
-    "url": "https://rhinon.tech",
+    "name": "Saleszium",
+    "url": "https://saleszium.com",
     "description": "AI Chatbot & All-in-One Customer Growth Platform",
     "potentialAction": {
       "@type": "SearchAction",
-      "target": "https://rhinon.tech/search?q={search_term_string}",
+      "target": "https://saleszium.com/search?q={search_term_string}",
       "query-input": "required name=search_term_string"
     }
   };

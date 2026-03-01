@@ -26,7 +26,7 @@ const features = [
   {
     title: "Scales with you",
     description:
-      "From small businesses to enterprises, Rhinon grows with your vision.",
+      "From small businesses to enterprises, Saleszium grows with your vision.",
   },
 ];
 

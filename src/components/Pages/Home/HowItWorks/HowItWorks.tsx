@@ -23,7 +23,7 @@ const features: Feature[] = [
     title: "Step 1: Capture",
     subtitle: "AI chatbot greets every visitor.",
     description:
-      "Rhinontech engages website visitors the moment they land, answering queries, collecting details, and identifying intent using your custom-trained data.",
+      "Saleszium engages website visitors the moment they land, answering queries, collecting details, and identifying intent using your custom-trained data.",
     highlight:
       "No visitor left unattended. Every chat becomes a qualified lead.",
     cta: "Try Now",
@@ -118,7 +118,7 @@ export default function HowItWorks() {
             <span className="text-sm text-gray-400">Workflow</span>
           </div>
           <h2 className="text-3xl sm:text-5xl font-bold text-center bg-gradient-text-radial bg-clip-text text-transparent pb-2 leading-[1.15]">
-            How Rhinontech Works
+            How Saleszium Works
           </h2>
           <p className="text-muted-foreground text-base md:text-lg tracking-wide">
             From first chat to closed deal — one AI layer powers your entire
@@ -139,8 +139,8 @@ export default function HowItWorks() {
               >
                 <div
                   className={`w-full transition-all duration-500 ${activeIndex === index
-                      ? "opacity-100"
-                      : "lg:opacity-40 opacity-100"
+                    ? "opacity-100"
+                    : "lg:opacity-40 opacity-100"
                     }`}
                 >
                   <div className="flex flex-col gap-5">
@@ -189,8 +189,8 @@ export default function HowItWorks() {
                   <div
                     key={feature.id}
                     className={`absolute inset-0 transition-all duration-700 ease-out ${activeIndex === index
-                        ? "opacity-100 scale-100"
-                        : "opacity-0 scale-105"
+                      ? "opacity-100 scale-100"
+                      : "opacity-0 scale-105"
                       }`}
                   >
                     <img
@@ -209,8 +209,8 @@ export default function HowItWorks() {
                     <div
                       key={index}
                       className={`h-1.5 rounded-full transition-all duration-500 ${index === activeIndex
-                          ? "w-10 bg-gradient-to-r from-blue-500 to-purple-600"
-                          : "w-4 bg-white/20"
+                        ? "w-10 bg-gradient-to-r from-blue-500 to-purple-600"
+                        : "w-4 bg-white/20"
                         }`}
                     />
                   ))}

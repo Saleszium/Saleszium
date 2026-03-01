@@ -164,11 +164,11 @@ const Booking: React.FC = () => {
 
         <div className="max-w-6xl mx-auto p-8 relative z-10 mt-20">
           <h1 className="text-5xl font-bold text-center mb-4 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
-            See Rhinon in action
+            See Saleszium in action
           </h1>
           <p className="text-center text-gray-400 mb-12 text-lg">
             Reserve a time slot below, then complete the form to tell us a bit
-            more about yourself. We look forward to showing how Rhinon can help
+            more about yourself. We look forward to showing how Saleszium can help
             your business.
           </p>
 
@@ -227,11 +227,11 @@ const Booking: React.FC = () => {
 
       <div className="max-w-6xl mx-auto p-8 relative z-10 mt-20">
         <h2 className="text-5xl font-bold text-center mb-4 bg-gradient-to-r from-white to-gray-400 bg-clip-text text-transparent">
-          See Rhinon in action
+          See Saleszium in action
         </h2>
         <p className="text-center text-gray-400 mb-12 text-lg">
           Reserve a time slot below, then complete the form to tell us a bit
-          more about yourself. We look forward to showing how Rhinon can help
+          more about yourself. We look forward to showing how Saleszium can help
           your business.
         </p>
 
@@ -247,13 +247,13 @@ const Booking: React.FC = () => {
                   height={40}
                 />
                 <div>
-                  <p className="text-sm text-gray-400">Team from Rhinon</p>
+                  <p className="text-sm text-gray-400">Team from Saleszium</p>
                   <h2 className="text-xl font-semibold mt-1 text-white">
-                    Find a time to meet with Rhinon
+                    Find a time to meet with Saleszium
                   </h2>
                   <p className="text-sm text-gray-400 mt-2">
                     A quick chat to learn more about your needs and to demo
-                    Rhinon's abilities.
+                    Saleszium's abilities.
                   </p>
                 </div>
               </div>

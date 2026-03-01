@@ -2,12 +2,12 @@ import Features from "@/components/Pages/Features/Features";
 import React from "react";
 
 export const metadata = {
-  title: "Rhinon Features – AI Chatbot, CRM, and Customer Growth Tools",
+  title: "Saleszium Features – AI Chatbot, CRM, and Customer Growth Tools",
   description:
-    "Discover Rhinon's AI chatbot features: automated chat, CRM integration, and smart support tools to scale your business engagement.",
+    "Discover Saleszium's AI chatbot features: automated chat, CRM integration, and smart support tools to scale your business engagement.",
   keywords: [
     "AI Chatbot Features",
-    "Rhinon Features",
+    "Saleszium Features",
     "AI Customer Growth Platform",
     "CRM and Chatbot Integration",
     "AI Support Tools",
@@ -20,30 +20,30 @@ export const metadata = {
   robots:
     "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   alternates: {
-    canonical: "https://rhinon.tech/features",
+    canonical: "https://saleszium.com/features",
   },
   openGraph: {
     locale: "en_GB",
     type: "website",
-    title: "Rhinon Features – AI Chatbot, CRM, and Customer Growth Tools",
+    title: "Saleszium Features – AI Chatbot, CRM, and Customer Growth Tools",
     description:
-      "Discover how Rhinon’s AI chatbot, CRM, and automation tools work together to capture leads, resolve customer queries, and drive faster growth.",
-    url: "https://rhinon.tech/features",
-    siteName: "Rhinon Tech",
+      "Discover how Saleszium's AI chatbot, CRM, and automation tools work together to capture leads, resolve customer queries, and drive faster growth.",
+    url: "https://saleszium.com/features",
+    siteName: "Saleszium",
     images: [
       {
         url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
-        alt: "Rhinon Features – AI Chatbot Platform and CRM Integration",
+        alt: "Saleszium Features – AI Chatbot Platform and CRM Integration",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rhinon Features – AI Chatbot, CRM, and Growth Automation Tools",
+    title: "Saleszium Features – AI Chatbot, CRM, and Growth Automation Tools",
     description:
-      "See how Rhinon empowers businesses with AI chatbots, CRM automation, and customer engagement tools designed to help you grow smarter.",
+      "See how Saleszium empowers businesses with AI chatbots, CRM automation, and customer engagement tools designed to help you grow smarter.",
     images: [
       "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
     ],
@@ -59,7 +59,7 @@ const page = () => {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
-    "name": "Rhinon AI Chatbot",
+    "name": "Saleszium AI Chatbot",
     "applicationCategory": "BusinessApplication",
     "offers": {
       "@type": "Offer",

@@ -1,16 +1,16 @@
 export const metadata = {
-  title: "Terms & Conditions – Rhinon AI Chat & Customer Growth Platform",
+  title: "Terms & Conditions – Saleszium AI Chat & Customer Growth Platform",
   description:
-    "Read Rhinon's Terms and Conditions to understand your rights, responsibilities, and usage policies for our AI chatbot and CRM automation platform.",
+    "Read Saleszium's Terms and Conditions to understand your rights, responsibilities, and usage policies for our AI chatbot and CRM automation platform.",
   keywords: [
-    "Rhinon terms and conditions",
-    "Rhinon AI chatbot terms",
-    "Rhinon CRM policies",
-    "Rhinon AI legal",
+    "Saleszium terms and conditions",
+    "Saleszium AI chatbot terms",
+    "Saleszium CRM policies",
+    "Saleszium AI legal",
     "AI chatbot service agreement",
-    "Rhinon platform terms",
-    "Rhinon privacy and terms",
-    "AI automation policy Rhinon",
+    "Saleszium platform terms",
+    "Saleszium privacy and terms",
+    "AI automation policy Saleszium",
   ],
   robots:
     "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
@@ -20,25 +20,25 @@ export const metadata = {
   openGraph: {
     locale: "en_GB",
     type: "article",
-    title: "Terms & Conditions – Rhinon AI Chat Platform",
+    title: "Terms & Conditions – Saleszium AI Chat Platform",
     description:
-      "Understand the legal terms and usage conditions for Rhinon’s AI chatbot and customer automation services.",
+      "Understand the legal terms and usage conditions for Saleszium's AI chatbot and customer automation services.",
     url: "https://rhinontech.com/terms-and-conditions",
-    siteName: "Rhinon",
+    siteName: "Saleszium",
     images: [
       {
         url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
-        alt: "Rhinon Terms and Conditions Page",
+        alt: "Saleszium Terms and Conditions Page",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Rhinon Terms & Conditions | AI Chat Platform",
+    title: "Saleszium Terms & Conditions | AI Chat Platform",
     description:
-      "Explore Rhinon’s Terms and Conditions for responsible use of our AI chatbot and CRM automation services.",
+      "Explore Saleszium's Terms and Conditions for responsible use of our AI chatbot and CRM automation services.",
   },
 };
 
@@ -46,15 +46,15 @@ export default function TermsAndConditions() {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Terms and Conditions - Rhinon Tech",
-    "description": "Read Rhinon's Terms and Conditions for our AI chatbot and CRM platform",
+    "headline": "Terms and Conditions - Saleszium",
+    "description": "Read Saleszium's Terms and Conditions for our AI chatbot and CRM platform",
     "author": {
       "@type": "Organization",
-      "name": "Rhinon Tech"
+      "name": "Saleszium"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Rhinon Tech",
+      "name": "Saleszium",
       "logo": {
         "@type": "ImageObject",
         "url": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"
@@ -77,7 +77,7 @@ export default function TermsAndConditions() {
 
           <p className="text-gray-300 mb-8">
             Welcome to{" "}
-            <span className="font-semibold text-white">Rhinon Tech</span>! These
+            <span className="font-semibold text-white">Saleszium</span>! These
             terms and conditions govern your use of our website and services. By
             accessing or using our platform, you agree to comply with the terms
             outlined below:
@@ -112,7 +112,7 @@ export default function TermsAndConditions() {
               <li className="flex items-start">
                 <span className="text-blue-400 mr-2">•</span>
                 <span>
-                  All content, trademarks, and technology provided by Rhinon Tech
+                  All content, trademarks, and technology provided by Saleszium
                   are the exclusive property of the company.
                 </span>
               </li>
@@ -135,7 +135,7 @@ export default function TermsAndConditions() {
               <li className="flex items-start">
                 <span className="text-blue-400 mr-2">•</span>
                 <span>
-                  Rhinon Tech is not liable for indirect, incidental, or
+                  Saleszium is not liable for indirect, incidental, or
                   consequential damages arising from service usage.
                 </span>
               </li>
@@ -151,7 +151,7 @@ export default function TermsAndConditions() {
               <li className="flex items-start">
                 <span className="text-blue-400 mr-2">•</span>
                 <span>
-                  Rhinon Tech reserves the right to update these terms at any
+                  Saleszium reserves the right to update these terms at any
                   time. Please review them periodically.
                 </span>
               </li>

@@ -53,7 +53,7 @@ export default function HeroSection() {
                font-bold leading-snug sm:leading-tight md:leading-[65px] 
                pb-3 px-4"
           >
-            Rhinon : The Future of Customer Connection
+            Saleszium : The Future of Customer Connection
           </h1>
 
           <p

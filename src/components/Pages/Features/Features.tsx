@@ -90,7 +90,7 @@ export default function Features() {
       number: "(01)",
       title: "Multilingual AI Chatbot",
       description:
-        "Break language barriers with our advanced multilingual support system. Rhinon AI automatically detects and responds in your customer’s language, ensuring personalized and inclusive communication worldwide.",
+        "Break language barriers with our advanced multilingual support system. Saleszium AI automatically detects and responds in your customer’s language, ensuring personalized and inclusive communication worldwide.",
       image:
         "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/3.png",
     },
@@ -106,7 +106,7 @@ export default function Features() {
       number: "(03)",
       title: "Customizable Workflows",
       description:
-        "Design custom logic for automated replies, ticket creation, or lead routing — without writing a single line of code. Rhinon’s workflow builder gives you full control over how your bot engages customers.",
+        "Design custom logic for automated replies, ticket creation, or lead routing — without writing a single line of code. Saleszium's workflow builder gives you full control over how your bot engages customers.",
       image:
         "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/1.png",
     },
@@ -114,7 +114,7 @@ export default function Features() {
       number: "(04)",
       title: "Seamless Integrations",
       description:
-        "Integrate effortlessly with your CRM, WhatsApp, or email ticketing system. Rhinon AI ensures smooth communication between your platforms, agents, and automation pipelines.",
+        "Integrate effortlessly with your CRM, WhatsApp, or email ticketing system. Saleszium AI ensures smooth communication between your platforms, agents, and automation pipelines.",
       image:
         "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/4.png",
     },
@@ -122,7 +122,7 @@ export default function Features() {
       number: "(05)",
       title: "Voice & WhatsApp Bots",
       description:
-        "Go beyond chat — deploy voice-based bots and WhatsApp automation that work hand-in-hand with your Rhinon dashboard for real-time engagement and tracking.",
+        "Go beyond chat — deploy voice-based bots and WhatsApp automation that work hand-in-hand with your Saleszium dashboard for real-time engagement and tracking.",
       image:
         "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/5.png",
     },
@@ -547,7 +547,7 @@ export default function Features() {
               ref={titleRef2}
               className="text-3xl md:text-5xl font-semibold text-white leading-snug"
             >
-              At Rhinon Tech, we’re redefining what customer engagement means.
+              At Saleszium, we’re redefining what customer engagement means.
               Our AI chatbot combines intelligence, empathy, and automation to
               handle queries, create tickets, and respond instantly — in any
               language, at any scale. Whether you’re a startup or an enterprise,
@@ -585,7 +585,7 @@ export default function Features() {
                   <img
                     src={service.image}
                     className="w-full h-full object-cover"
-                    alt={`${service.title} - Rhinon AI feature demonstration`}
+                    alt={`${service.title} - Saleszium AI feature demonstration`}
                   />
                 </div>
               </div>

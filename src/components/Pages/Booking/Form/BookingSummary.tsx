@@ -20,17 +20,17 @@ export function BookingSummary({
       <div className="flex flex-col items-start gap-3 mb-6">
         <Image
           src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark.png"
-          alt="Rhinon Tech logo"
+          alt="Saleszium logo"
           width={40}
           height={40}
         />
         <div>
-          <p className="text-sm text-gray-400">Team from Rhinon</p>
+          <p className="text-sm text-gray-400">Team from Saleszium</p>
           <h2 className="text-xl font-semibold mt-1 text-white">
-            Find a time to meet with Rhinon
+            Find a time to meet with Saleszium
           </h2>
           <p className="text-sm text-gray-400 mt-2">
-            A quick chat to learn more about your needs and to demo Rhinon's
+            A quick chat to learn more about your needs and to demo Saleszium's
             abilities.
           </p>
         </div>

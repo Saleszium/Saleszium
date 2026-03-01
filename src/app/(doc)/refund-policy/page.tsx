@@ -1,54 +1,54 @@
 import React from "react";
 
 export const metadata = {
-  title: "Refund Policy – Rhinon Tech | AI Chatbot & Automation Platform",
+  title: "Refund Policy – Saleszium | AI Chatbot & Automation Platform",
   description:
-    "Read Rhinon Tech’s refund policy for AI chatbot and automation subscriptions. Learn about refund eligibility, non-refundable items, and our transparent process for refund requests.",
+    "Read Saleszium’s refund policy for AI chatbot and automation subscriptions. Learn about refund eligibility, non-refundable items, and our transparent process for refund requests.",
   keywords: [
-    "Rhinon Refund Policy",
+    "Saleszium Refund Policy",
     "AI Chatbot Refund Policy",
-    "Rhinon Tech Refunds",
+    "Saleszium Refunds",
     "Chatbot Subscription Refund",
     "SaaS Refund Policy",
     "AI Platform Refund Process",
     "Customer Support Refunds",
     "Automation Software Refund Policy",
-    "Rhinon Terms and Refunds",
-    "Rhinon Tech Payment Policy",
-    "Refund Request Rhinon",
-    "Rhinon Tech Cancellations",
-    "Rhinon Subscription Refund",
-    "Rhinon Billing Policy",
-    "Refund Guidelines Rhinon Tech",
+    "Saleszium Terms and Refunds",
+    "Saleszium Payment Policy",
+    "Refund Request Saleszium",
+    "Saleszium Cancellations",
+    "Saleszium Subscription Refund",
+    "Saleszium Billing Policy",
+    "Refund Guidelines Saleszium",
   ],
   robots:
     "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
   alternates: {
-    canonical: "https://rhinon.tech/refund-policy",
+    canonical: "https://saleszium.com/refund-policy",
   },
   openGraph: {
     locale: "en_GB",
     type: "website",
-    title: "Refund Policy – Rhinon Tech | AI Chatbot & Automation Platform",
+    title: "Refund Policy – Saleszium | AI Chatbot & Automation Platform",
     description:
-      "Review Rhinon Tech’s refund policy for AI chatbot subscriptions. Understand refund eligibility, non-refundable services, and the simple refund process.",
-    url: "https://rhinon.tech/refund-policy",
-    siteName: "Rhinon Tech",
+      "Review Saleszium’s refund policy for AI chatbot subscriptions. Understand refund eligibility, non-refundable services, and the simple refund process.",
+    url: "https://saleszium.com/refund-policy",
+    siteName: "Saleszium",
     publishedTime: "2025-05-06T20:45:15+05:30",
     images: [
       {
         url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
         width: 1200,
         height: 630,
-        alt: "Rhinon Tech Refund Policy",
+        alt: "Saleszium Refund Policy",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Refund Policy – Rhinon Tech | AI Chatbot & Automation Platform",
+    title: "Refund Policy – Saleszium | AI Chatbot & Automation Platform",
     description:
-      "Learn about Rhinon Tech’s refund policy, eligibility terms, and refund process for AI chatbot subscriptions.",
+      "Learn about Saleszium’s refund policy, eligibility terms, and refund process for AI chatbot subscriptions.",
     images: [
       "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
     ],
@@ -64,15 +64,15 @@ export default function RefundPolicy() {
   const schemaData = {
     "@context": "https://schema.org",
     "@type": "Article",
-    "headline": "Refund Policy - Rhinon Tech",
-    "description": "Read Rhinon Tech's refund policy for AI chatbot and automation subscriptions",
+    "headline": "Refund Policy - Saleszium",
+    "description": "Read Saleszium's refund policy for AI chatbot and automation subscriptions",
     "author": {
       "@type": "Organization",
-      "name": "Rhinon Tech"
+      "name": "Saleszium"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Rhinon Tech",
+      "name": "Saleszium",
       "logo": {
         "@type": "ImageObject",
         "url": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png"
@@ -92,7 +92,7 @@ export default function RefundPolicy() {
           <h1 className="text-4xl font-bold text-white mb-4">Refund Policy</h1>
 
           <p className="text-gray-300 mb-8">
-            <span className="font-semibold text-white">Rhinon Tech</span> aims to
+            <span className="font-semibold text-white">Saleszium</span> aims to
             provide transparent refund policies for its customers. Below are the
             terms that apply to refund eligibility and processes:
           </p>

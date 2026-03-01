@@ -68,7 +68,7 @@ export default function BlogDetail({ post }: BlogDetailProps) {
     }, []);
 
     const handleShare = (platform: string) => {
-        const url = `https://rhinon.tech/blogs/${post.slug}`;
+        const url = `https://saleszium.com/blogs/${post.slug}`;
         const text = post.title;
 
         let shareUrl = "";

@@ -7,7 +7,7 @@ export default function ContactSales() {
     <div className="flex flex-col md:flex-row justify-between items-center max-w-5xl mx-auto  px-4 md:px-0 gap-6">
       <div className="text-center md:text-left mb-6 md:mb-0">
         <h2 className="text-3xl sm:text-4xl font-semibold">
-          See how your team can grow with Rhinon
+          See how your team can grow with Saleszium
         </h2>
       </div>
       <div className="flex flex-col sm:flex-row gap-4">

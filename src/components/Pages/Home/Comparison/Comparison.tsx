@@ -4,80 +4,80 @@ export default function ComparisonSection() {
   const comparisonData = [
     {
       label: "Core Purpose",
-      rhinon: "Unified AI Customer Engagement & Revenue Layer",
+      saleszium: "Unified AI Customer Engagement & Revenue Layer",
       generic: "Customer Support + Basic Lead Chat",
       multiple: "Disconnected tools for each function",
     },
     {
       label: "Setup & Time-to-Value",
-      rhinon: "One script install (live in <10 mins)",
+      saleszium: "One script install (live in <10 mins)",
       generic: "Requires long onboarding & setup",
       multiple: "Complex integration setup between multiple tools",
     },
     {
       label: "Lead Capture & Qualification",
-      rhinon: "Built-in AI identifies, qualifies & routes leads automatically",
+      saleszium: "Built-in AI identifies, qualifies & routes leads automatically",
       generic: "Basic lead forms or manual tagging",
       multiple: "Lead data scattered across tools. Hard to track",
     },
     {
       label: "AI Intelligence",
-      rhinon: "RAG-based answers from your docs + CRM context",
+      saleszium: "RAG-based answers from your docs + CRM context",
       generic: "Generic chatbot AI trained on FAQs",
       multiple: "Each tool has separate AI with inconsistent responses",
     },
     {
       label: "Data Sync & Workflow",
-      rhinon: "All data unified - CRM, chat, and campaigns in one system",
+      saleszium: "All data unified - CRM, chat, and campaigns in one system",
       generic: "Partial integrations, often expensive add-ons",
       multiple: "Prone to sync failures, data silos & manual updates",
     },
     {
       label: "Scalability & Maintenance",
-      rhinon: "Scales automatically, minimal dev maintenance",
+      saleszium: "Scales automatically, minimal dev maintenance",
       generic: "Grows costly with seats & add-ons",
       multiple: "High maintenance cost, technical overhead",
     },
     {
       label: "Customization & Control",
-      rhinon: "Developer-friendly (npm + API) + no-code setup",
+      saleszium: "Developer-friendly (npm + API) + no-code setup",
       generic: "Limited control, mostly UI-based customizations",
       multiple: "Requires engineering for every integration or tweak",
     },
     {
       label: "Reporting & Insights",
-      rhinon: "Unified dashboard: leads, support, conversions",
+      saleszium: "Unified dashboard: leads, support, conversions",
       generic: "Separate analytics per module",
       multiple: "Fragmented reports, no clear ROI visibility",
     },
     {
       label: "Pricing & ROI",
-      rhinon: "Pay for outcomes, not seats, affordable for lean teams",
+      saleszium: "Pay for outcomes, not seats, affordable for lean teams",
       generic: "Tiered, per-seat pricing, expensive as you grow",
       multiple: "Multiple subscriptions, highest cost overall",
     },
     {
       label: "Who It’s Built For",
-      rhinon: "CX, Growth, and Marketing teams at lean startups & SMBs",
+      saleszium: "CX, Growth, and Marketing teams at lean startups & SMBs",
       generic: "Primarily CX teams at mid-large companies",
       multiple: "Founders juggling multiple tools for each function",
     },
     {
       label: "Speed of Iteration",
-      rhinon: "Test → Learn → Deploy in minutes",
+      saleszium: "Test → Learn → Deploy in minutes",
       generic: "Slower, dependent on vendor support",
       multiple: "Slow, needs dev support across tools",
     },
     {
       label: "Key Value",
-      rhinon:
+      saleszium:
         "Converts more, costs less, and gives full visibility across the funnel",
       generic: "Good for support, limited for growth & revenue",
       multiple: "Flexible but chaotic, lacks unified intelligence",
     },
     {
       label: "Overall Verdict",
-      rhinon: (
+      saleszium: (
         <div className="flex items-center justify-center gap-2">
           <span>Unified, smart, and built for modern lean teams</span>
         </div>
@@ -103,11 +103,11 @@ export default function ComparisonSection() {
           Comparison
         </button>
         <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold mb-4">
-          Why Teams Choose <span className="text-[#0E489F]">Rhinon</span> Over
+          Why Teams Choose <span className="text-[#0E489F]">Saleszium</span> Over
           Other Platforms
         </h2>
         <p className="text-gray-400 max-w-2xl mx-auto text-sm sm:text-base">
-          Compare how Rhinon stacks up against other customer engagement
+          Compare how Saleszium stacks up against other customer engagement
           platforms.
         </p>
       </div>
@@ -119,7 +119,7 @@ export default function ComparisonSection() {
             {/* Header Row */}
             <div className="bg-black p-4 sm:p-6 font-semibold text-base sm:text-lg"></div>
             <div className="bg-[#0E489F] text-white p-4 sm:p-6 font-semibold text-center text-base sm:text-lg">
-              Rhinon
+              Saleszium
             </div>
             <div className="bg-gray-900 text-gray-300 p-4 sm:p-6 font-semibold text-center text-base sm:text-lg">
               Generic Platforms
@@ -139,12 +139,12 @@ export default function ComparisonSection() {
                   {row.label}
                 </div>
 
-                {/* Rhinon Column */}
+                {/* Saleszium Column */}
                 <div className="p-4 sm:p-5 flex justify-center items-center text-center bg-[#355b94] text-gray-100 text-sm sm:text-base">
-                  {typeof row.rhinon === "string" ? (
-                    <span>{row.rhinon}</span>
+                  {typeof row.saleszium === "string" ? (
+                    <span>{row.saleszium}</span>
                   ) : (
-                    row.rhinon
+                    row.saleszium
                   )}
                 </div>
 

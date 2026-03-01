@@ -25,10 +25,10 @@ const data = {
     address: "Hyderabad, Telangana, India",
   },
   company: {
-    name: "Rhinon Tech",
+    name: "Saleszium",
     description:
       "Building beautiful and functional web experiences with modern technologies. We help startups and businesses create their digital presence.",
-    logo: "/assets/rhinonlogo.png",
+    logo: "/assets/Saleszium_Light_Logo.png",
   },
 };
 
@@ -93,8 +93,8 @@ export default function Footer() {
                 <div className="text-primary flex justify-center gap-2 sm:justify-start">
                   <img
                     src={data.company.logo || "/placeholder.svg"}
-                    alt="Rhinon Tech logo - AI chatbot and customer growth platform"
-                    className="h-[40px] w-auto transition-transform duration-300 hover:scale-110"
+                    alt="Saleszium logo - AI chatbot and customer growth platform"
+                    className="h-[56px] w-auto transition-transform duration-300 hover:scale-110"
                   />
                 </div>
 

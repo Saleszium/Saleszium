@@ -159,7 +159,7 @@ export function BookingForm({
 
         <div>
           <label className="block text-sm font-medium mb-2 text-gray-200">
-            How are you planning to use Rhinon? <span className="text-red-400">*</span>
+            How are you planning to use Saleszium? <span className="text-red-400">*</span>
           </label>
           <div className="space-y-2">
             {[
@@ -211,7 +211,7 @@ export function BookingForm({
 
         <div>
           <label className="block text-sm font-medium mb-1.5 text-gray-200">
-            How did you hear about Rhinon? <span className="text-red-400">*</span>
+            How did you hear about Saleszium? <span className="text-red-400">*</span>
           </label>
           <textarea
             value={formData.hearAbout}

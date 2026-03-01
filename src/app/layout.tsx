@@ -17,8 +17,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rhinon Tech | Home",
-  description: "Rhinon Tech - Your AI Assistant",
+  title: "Saleszium | Home",
+  description: "Saleszium - Your AI Assistant",
   verification: {
     google: "oFNjd84lhv6mmqsdSBESEE01R9vODYcjfYeb2DNcu50",
   },
@@ -39,8 +39,8 @@ export default function RootLayout({
             __html: JSON.stringify({
               "@context": "https://schema.org",
               "@type": "Organization",
-              "name": "Rhinon Tech",
-              "url": "https://rhinon.tech",
+              "name": "Saleszium",
+              "url": "https://saleszium.com",
               "logo": "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
               "description": "AI-powered chatbot and customer growth automation platform",
               "sameAs": [

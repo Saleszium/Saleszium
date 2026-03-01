@@ -4,7 +4,7 @@ export default function sitemap() {
   const blogPosts = getAllBlogPosts();
 
   const blogUrls = blogPosts.map((post) => ({
-    url: `https://rhinon.tech/blogs/${post.slug}`,
+    url: `https://saleszium.com/blogs/${post.slug}`,
     lastModified: new Date(post.modifiedDate || post.publishedDate),
     changeFrequency: "weekly" as const,
     priority: 0.6,
@@ -12,37 +12,37 @@ export default function sitemap() {
 
   return [
     {
-      url: "https://rhinon.tech/",
+      url: "https://saleszium.com/",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 1,
     },
     {
-      url: "https://rhinon.tech/features",
+      url: "https://saleszium.com/features",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
     {
-      url: "https://rhinon.tech/about",
+      url: "https://saleszium.com/about",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
     {
-      url: "https://rhinon.tech/blogs",
+      url: "https://saleszium.com/blogs",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
     {
-      url: "https://rhinon.tech/pricing",
+      url: "https://saleszium.com/pricing",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 0.8,
     },
     {
-      url: "https://rhinon.tech/book-demo",
+      url: "https://saleszium.com/book-demo",
       lastModified: new Date(),
       changeFrequency: "daily" as const,
       priority: 0.8,

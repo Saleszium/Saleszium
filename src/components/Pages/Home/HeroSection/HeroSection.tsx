@@ -93,7 +93,7 @@ export function HeroSection() {
                font-bold leading-snug sm:leading-tight md:leading-[65px] 
                pb-3 px-4"
                 >
-                  Rhinon : All-in-One Customer Growth Platform
+                  Saleszium : All-in-One Customer Growth Platform
                 </h1>
 
                 <p
@@ -185,7 +185,7 @@ export function HeroSection() {
                   <img
                     className="aspect-15/8 relative hidden rounded-md dark:block"
                     src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Screenshot%202025-11-13%20at%2000.12.20.png"
-                    alt="Rhinon AI chatbot dashboard interface showing CRM and customer support features"
+                    alt="Saleszium AI chatbot dashboard interface showing CRM and customer support features"
                     width="2700"
                     height="1440"
                   />

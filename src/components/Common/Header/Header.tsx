@@ -47,11 +47,11 @@ export const HeroHeader = () => {
                 className="flex items-center space-x-2"
               >
                 <Image
-                  src="/assets/rhinonlogo.png"
-                  alt="Rhinon Tech Logo"
-                  width={100}
-                  height={100}
-                  className="object-contain h-[40px] w-auto"
+                  src="/assets/Saleszium_Light_Logo.png"
+                  alt="Saleszium Logo"
+                  width={120}
+                  height={120}
+                  className="object-contain h-[56px] w-auto"
                 />
               </Link>
               {/* Mobile Menu Button */}

@@ -31,21 +31,21 @@ export async function generateMetadata({
     }
 
     return {
-        title: `${post.title} | Rhinon Tech Blog`,
+        title: `${post.title} | Saleszium Blog`,
         description: post.seo.metaDescription,
         keywords: post.seo.keywords,
         robots:
             "index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
         alternates: {
-            canonical: `https://rhinon.tech/blogs/${post.slug}`,
+            canonical: `https://saleszium.com/blogs/${post.slug}`,
         },
         openGraph: {
             locale: "en_GB",
             type: "article",
             title: post.title,
             description: post.seo.metaDescription,
-            url: `https://rhinon.tech/blogs/${post.slug}`,
-            siteName: "Rhinon Tech",
+            url: `https://saleszium.com/blogs/${post.slug}`,
+            siteName: "Saleszium",
             publishedTime: post.publishedDate,
             modifiedTime: post.modifiedDate || post.publishedDate,
             authors: [post.author.name],
@@ -93,7 +93,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         },
         publisher: {
             "@type": "Organization",
-            name: "Rhinon Tech",
+            name: "Saleszium",
             logo: {
                 "@type": "ImageObject",
                 url: "https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark%202.png",
@@ -101,7 +101,7 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
         },
         mainEntityOfPage: {
             "@type": "WebPage",
-            "@id": `https://rhinon.tech/blogs/${post.slug}`,
+            "@id": `https://saleszium.com/blogs/${post.slug}`,
         },
         keywords: post.tags.join(", "),
         articleSection: post.category,
@@ -117,19 +117,19 @@ export default async function BlogPostPage({ params }: BlogPostPageProps) {
                 "@type": "ListItem",
                 position: 1,
                 name: "Home",
-                item: "https://rhinon.tech",
+                item: "https://saleszium.com",
             },
             {
                 "@type": "ListItem",
                 position: 2,
                 name: "Blogs",
-                item: "https://rhinon.tech/blogs",
+                item: "https://saleszium.com/blogs",
             },
             {
                 "@type": "ListItem",
                 position: 3,
                 name: post.title,
-                item: `https://rhinon.tech/blogs/${post.slug}`,
+                item: `https://saleszium.com/blogs/${post.slug}`,
             },
         ],
     };

@@ -1,6 +1,6 @@
 // scripts/generate-sitemap.js
 const fs = require("fs");
-const baseUrl = "https://rhinon.tech";
+const baseUrl = "https://saleszium.com";
 
 const staticPaths = [
   "/",

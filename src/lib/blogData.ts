@@ -56,7 +56,7 @@ export const blogPosts: BlogPost[] = [
             name: "Sarah Johnson",
             avatar: "https://api.dicebear.com/7.x/avataaars/svg?seed=Sarah",
             title: "AI Research Lead",
-            bio: "Sarah is an AI researcher with over 10 years of experience in natural language processing and conversational AI. She leads Rhinon's AI innovation team.",
+            bio: "Sarah is an AI researcher with over 10 years of experience in natural language processing and conversational AI. She leads Saleszium's AI innovation team.",
             social: {
                 twitter: "https://twitter.com/rhinontech",
                 linkedin: "https://www.linkedin.com/company/rhinontech",
