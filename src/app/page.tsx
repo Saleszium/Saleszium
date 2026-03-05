@@ -80,6 +80,7 @@ export default function Page() {
 
   return (
     <>
+      {/* shad */}
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(schemaData) }}
