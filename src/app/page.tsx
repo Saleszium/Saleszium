@@ -2,7 +2,7 @@ import HomePage from "@/components/Pages/Home/HomePage";
 import React from "react";
 
 export const metadata = {
-  title: "saleszium: AI Chatbot & All-in-One Customer Growth Platform",
+  title: "Saleszium: AI Chatbot & All-in-One Customer Growth Platform",
   description:
     "Meet the AI system that unifies chat, CRM and support. Capture leads, resolve queries and grow faster",
   keywords: [
