@@ -131,7 +131,7 @@ export const HeroHeader = () => {
                     variant="ghost"
                     className="flex-1 sm:flex-initial h-[42px] rounded-xl px-5 text-sm font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg"
                   >
-                    <Link href="https://app.rhinontech.com/auth/signup">
+                    <Link href="https://app.saleszium.com/auth/signup">
                       <span className="text-nowrap">Get Started</span>
                     </Link>
                   </Button>
