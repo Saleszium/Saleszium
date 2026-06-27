@@ -1,10 +1,10 @@
 import { useEffect } from "react";
-import Rhinontech from "@saleszium/botsdk-test";
+import Rhinontech from "@saleszium/botsdk";
 
 export default function Chatbot() {
   useEffect(() => {
     Rhinontech({
-      app_id: "BFOQJV",
+      app_id: "DA18Y5",
     });
   }, []);
 
