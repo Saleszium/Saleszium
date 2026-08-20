@@ -443,7 +443,7 @@ export default function Features() {
                     size="lg"
                     onClick={() =>
                       window.open(
-                        "https://app.rhinontech.com/auth/signup",
+                        "https://app.saleszium.com/auth/signup",
                         "_blank"
                       )
                     }

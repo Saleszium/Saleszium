@@ -89,7 +89,7 @@ export default function HeroSection() {
               asChild
               size="lg"
               onClick={() =>
-                window.open("https://app.rhinontech.com/auth/signup", "_blank")
+                window.open("https://app.saleszium.com/auth/signup", "_blank")
               }
               className="cursor-pointer flex-1 sm:w-full w-[280px] h-[50px] rounded-xl  px-7 sm:px-12 text-lg font-medium bg-blue-900 text-white transition-all duration-300 hover:bg-blue-800 hover:text-white"
             >

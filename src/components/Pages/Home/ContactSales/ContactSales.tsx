@@ -32,7 +32,7 @@ export default function ContactSales() {
             variant="ghost"
             className="flex-1 sm:w-full w-[340px] h-[50px] rounded-xl px-7 sm:px-12 text-lg font-medium border border-white transition-all duration-300 hover:scale-105 hover:shadow-lg  "
           >
-            <Link href="https://app.rhinontech.com/auth/signup">
+            <Link href="https://app.saleszium.com/auth/signup">
               <span className="text-nowrap">Get Started</span>
             </Link>
           </Button>

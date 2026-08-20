@@ -104,7 +104,7 @@ function Default({ isYearly }: { isYearly: boolean }) {
                 size="lg"
                 onClick={() =>
                   window.open(
-                    "https://app.rhinontech.com/auth/signup",
+                    "https://app.saleszium.com/auth/signup",
                     "_blank"
                   )
                 }
@@ -129,7 +129,7 @@ function Default({ isYearly }: { isYearly: boolean }) {
                 size="lg"
                 onClick={() =>
                   window.open(
-                    "https://app.rhinontech.com/auth/signup",
+                    "https://app.saleszium.com/auth/signup",
                     "_blank"
                   )
                 }
@@ -154,7 +154,7 @@ function Default({ isYearly }: { isYearly: boolean }) {
                 size="lg"
                 onClick={() =>
                   window.open(
-                    "https://app.rhinontech.com/auth/signup",
+                    "https://app.saleszium.com/auth/signup",
                     "_blank"
                   )
                 }

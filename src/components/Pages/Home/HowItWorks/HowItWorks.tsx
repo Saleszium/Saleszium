@@ -170,7 +170,7 @@ export default function HowItWorks() {
                     </p>
                     {feature.cta && (
                       <button className="mt-3 w-fit inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-white text-black font-semibold hover:bg-white/90 transition-colors">
-                        <Link href="https://app.rhinontech.com/auth/signup">
+                        <Link href="https://app.saleszium.com/auth/signup">
                           {feature.cta}
                         </Link>
                       </button>

@@ -19,10 +19,10 @@ export function BookingSummary({
     <div className="p-8 bg-white/5 border-r border-white/10">
       <div className="flex flex-col items-start gap-3 mb-6">
         <Image
-          src="https://rhinontech.s3.ap-south-1.amazonaws.com/rhinon-admin/Logo_Rhinon_Tech_Dark.png"
-          alt="Saleszium logo"
-          width={40}
-          height={40}
+          src="/assets/Saleszium_Light_Logo.png"
+          alt=""
+          width={120}
+          height={120}
         />
         <div>
           <p className="text-sm text-gray-400">Team from Saleszium</p>
