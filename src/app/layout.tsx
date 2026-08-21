@@ -51,7 +51,7 @@ export default function RootLayout({
               "contactPoint": {
                 "@type": "ContactPoint",
                 "contactType": "Customer Support",
-                "email": "support@rhinontech.com"
+                "email": "prabhat@saleszium.com"
               }
             })
           }}

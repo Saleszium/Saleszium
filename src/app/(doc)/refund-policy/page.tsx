@@ -128,10 +128,10 @@ export default function RefundPolicy() {
                 <span>
                   Submit a refund request through{" "}
                   <a
-                    href="mailto:support@rhinontech.com"
+                    href="mailto:prabhat@saleszium.com"
                     className="text-blue-400 hover:text-blue-300 font-medium underline"
                   >
-                    support@rhinontech.com
+                    prabhat@saleszium.com
                   </a>{" "}
                   with your order details.
                 </span>
@@ -167,10 +167,10 @@ export default function RefundPolicy() {
             <p className="text-gray-300">
               For inquiries, contact us at:{" "}
               <a
-                href="mailto:support@rhinontech.com"
+                href="mailto:prabhat@saleszium.com"
                 className="text-blue-400 hover:text-blue-300 font-medium underline"
               >
-                support@rhinontech.com
+                prabhat@saleszium.com
               </a>
             </p>
           </div>

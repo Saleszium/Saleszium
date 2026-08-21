@@ -121,10 +121,10 @@ export default function ReturnPolicy() {
             <p className="text-gray-300">
               For inquiries, contact us at:{" "}
               <a
-                href="mailto:info@rhinontech.com"
+                href="mailto:prabhat@saleszium.com"
                 className="text-blue-400 hover:text-blue-300 font-medium underline"
               >
-                info@rhinontech.com
+                prabhat@saleszium.com
               </a>
             </p>
           </div>

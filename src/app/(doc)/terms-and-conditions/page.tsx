@@ -163,10 +163,10 @@ export default function TermsAndConditions() {
             <p className="text-gray-300">
               For inquiries, contact us at:{" "}
               <a
-                href="mailto:support@rhinontech.com"
+                href="mailto:prabhat@saleszium.com"
                 className="text-blue-400 hover:text-blue-300 font-medium underline"
               >
-                support@rhinontech.com
+                prabhat@saleszium.com
               </a>
             </p>
           </div>

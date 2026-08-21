@@ -20,7 +20,7 @@ const data = {
     careers: "/careers",
   },
   contact: {
-    email: "support@rhinontech.com",
+    email: "prabhat@saleszium.com",
     phone: "+91 8249291789",
     address: "Hyderabad, Telangana, India",
   },
