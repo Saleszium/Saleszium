@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import Navbar from "@/components/common/Navbar/Navbar";
-import Footer from "@/components/common/Footer/Footer";
+import { HeroHeader } from "@/components/Common/Header/Header";
+import Footer from "@/components/Common/Footer/footer";
+import ChatbotWrapper from "@/components/Common/Chatbot/ChatbotWrapper";
+import Script from "next/script";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,8 +17,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Rhinon Tech",
-  description: "AI powered Chatbot",
+  title: "Saleszium | Home",
+  description: "Saleszium - Your AI Assistant",
+  verification: {
+    google: "oFNjd84lhv6mmqsdSBESEE01R9vODYcjfYeb2DNcu50",
+  },
 };
 
 export default function RootLayout({
@@ -25,12 +30,52 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en">
+    <html lang="en" className="dark">
+      <head>
+        {/* Organization Schema Markup */}
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              "name": "Saleszium",
+              "url": "https://saleszium.com",
+              "logo": "/assets/Saleszium_Logo.png",
+              "description": "AI-powered chatbot and customer growth automation platform",
+              "sameAs": [
+                "https://www.linkedin.com/company/rhinontech/posts/?feedView=all",
+                "https://www.instagram.com/rhinontech?igsh=MWo0NTkycHVxMTVubA==",
+                "https://www.youtube.com/@RhinonTech"
+              ],
+              "contactPoint": {
+                "@type": "ContactPoint",
+                "contactType": "Customer Support",
+                "email": "prabhat@saleszium.com"
+              }
+            })
+          }}
+        />
+        {/* Google Analytics */}
+        <Script
+          src="https://www.googletagmanager.com/gtag/js?id=G-9G0GGFT317"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`
+            window.dataLayer = window.dataLayer || [];
+            function gtag(){dataLayer.push(arguments);}
+            gtag('js', new Date());
+            gtag('config', 'G-9G0GGFT317');
+          `}
+        </Script>
+      </head>
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar />
+        <HeroHeader />
         {children}
+        <ChatbotWrapper />
         <Footer />
       </body>
     </html>
