@@ -1,62 +1,76 @@
-import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
-import "./globals.css";
-import { HeroHeader } from "@/components/Common/Header/Header";
-import Footer from "@/components/Common/Footer/footer";
-import ChatbotWrapper from "@/components/Common/Chatbot/ChatbotWrapper";
+import type { Metadata, Viewport } from "next";
+import { Montserrat } from "next/font/google";
 import Script from "next/script";
+import "./globals.css";
 
-const geistSans = Geist({
-  variable: "--font-geist-sans",
+const montserrat = Montserrat({
+  variable: "--font-montserrat",
   subsets: ["latin"],
 });
 
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
+const title = "Saleszium | Part of Rhinon Tech";
+const description =
+  "Something better is in the works. We're evolving our products and building technology that helps businesses work smarter.";
 
 export const metadata: Metadata = {
-  title: "Saleszium | Home",
-  description: "Saleszium - Your AI Assistant",
+  metadataBase: new URL("https://saleszium.com"),
+  title,
+  description,
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    siteName: "Saleszium",
+    title,
+    description,
+    images: [
+      {
+        url: "/assets/Saleszium_Logo.png",
+        width: 2046,
+        height: 672,
+        alt: "Saleszium",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title,
+    description,
+    images: ["/assets/Saleszium_Logo.png"],
+  },
   verification: {
     google: "oFNjd84lhv6mmqsdSBESEE01R9vODYcjfYeb2DNcu50",
   },
 };
 
+export const viewport: Viewport = {
+  themeColor: "#061b31",
+};
+
+const organization = {
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  name: "Saleszium",
+  url: "https://saleszium.com",
+  logo: "https://saleszium.com/assets/Saleszium_Logo.png",
+  parentOrganization: {
+    "@type": "Organization",
+    name: "Rhinon Tech",
+    url: "https://rhinontech.com",
+  },
+};
+
 export default function RootLayout({
   children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+}: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en" className="dark">
-      <head>
-        {/* Organization Schema Markup */}
+    <html lang="en" className={montserrat.variable}>
+      <body className="font-sans antialiased">
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "Organization",
-              "name": "Saleszium",
-              "url": "https://saleszium.com",
-              "logo": "/assets/Saleszium_Logo.png",
-              "description": "AI-powered chatbot and customer growth automation platform",
-              "sameAs": [
-                "https://www.linkedin.com/company/rhinontech/posts/?feedView=all",
-                "https://www.instagram.com/rhinontech?igsh=MWo0NTkycHVxMTVubA==",
-                "https://www.youtube.com/@RhinonTech"
-              ],
-              "contactPoint": {
-                "@type": "ContactPoint",
-                "contactType": "Customer Support",
-                "email": "prabhat@saleszium.com"
-              }
-            })
-          }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(organization) }}
         />
-        {/* Google Analytics */}
+        {children}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-9G0GGFT317"
           strategy="afterInteractive"
@@ -69,14 +83,6 @@ export default function RootLayout({
             gtag('config', 'G-9G0GGFT317');
           `}
         </Script>
-      </head>
-      <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
-      >
-        <HeroHeader />
-        {children}
-        <ChatbotWrapper />
-        <Footer />
       </body>
     </html>
   );
